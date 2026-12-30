@@ -2,8 +2,8 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Honkai: Star Rail — CE Tier List & Sổ Tay Liên Kết (Beta 2)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Honkai: Star Rail — CE Tier List & Sổ Tay Liên Kết</title>
   <meta name="description" content="Bảng xếp hạng Honkai: Star Rail Currency Wars (Tier List), Sổ Tay Liên Kết, Đội Hình gợi ý, Trang Bị, Chiến Lược, Môi Trường và Hào Quang.">
   <meta property="og:title" content="Honkai: Star Rail — CE Tier List & Sổ Tay Liên Kết">
   <meta property="og:description" content="Bảng xếp hạng nhân vật, liên kết, đội hình gợi ý, trang bị và chiến lược Currency Wars.">
@@ -2884,1382 +2884,15 @@
       }
     }
   </style>
-
-  <style id="beta2-theme">
-    /* =====================================================================
-       BETA 2 — Astral Starfield Console Theme + Section Accents + Mobile UX
-       ===================================================================== */
-    :root {
-      --b2-bg-base: #060912;
-      --b2-bg-deep: #0b1020;
-      --b2-surface: rgba(15, 21, 38, 0.86);
-      --b2-surface-strong: rgba(13, 18, 34, 0.96);
-      --b2-card: rgba(20, 27, 48, 0.78);
-      --b2-border: rgba(190, 210, 255, 0.11);
-      --b2-border-strong: rgba(190, 210, 255, 0.22);
-      --b2-text: #f3f6fc;
-      --b2-text-muted: #98a8c7;
-      --b2-gold: #f0c36d;
-      --b2-gold-deep: #d99b38;
-      --b2-cyan: #38e8ff;
-      --b2-cyan-soft: rgba(56, 232, 255, 0.16);
-      --b2-orange: #ff9f43;
-      --b2-emerald: #2ed573;
-      --b2-violet: #b598ff;
-      --b2-rose: #ff7f9e;
-      --b2-shadow-card: 0 8px 24px rgba(2, 6, 18, 0.48);
-      --b2-shadow-elev: 0 18px 48px rgba(1, 4, 14, 0.74);
-
-      /* Dynamic active section accent (updated by JS on tab switch) */
-      --section-accent: var(--b2-cyan);
-      --section-accent-soft: rgba(56, 232, 255, 0.14);
-      --section-glow: rgba(56, 232, 255, 0.16);
-    }
-
-    body[data-active-tab="lo-trinh"] {
-      --section-accent: var(--b2-gold);
-      --section-accent-soft: rgba(240, 195, 109, 0.14);
-      --section-glow: rgba(240, 195, 109, 0.16);
-    }
-    body[data-active-tab="nhan-vat"] {
-      --section-accent: var(--b2-cyan);
-      --section-accent-soft: rgba(56, 232, 255, 0.14);
-      --section-glow: rgba(56, 232, 255, 0.15);
-    }
-    body[data-active-tab="trang-bi"] {
-      --section-accent: var(--b2-orange);
-      --section-accent-soft: rgba(255, 159, 67, 0.14);
-      --section-glow: rgba(255, 159, 67, 0.15);
-    }
-    body[data-active-tab="moi-truong"] {
-      --section-accent: var(--b2-emerald);
-      --section-accent-soft: rgba(46, 213, 115, 0.14);
-      --section-glow: rgba(46, 213, 115, 0.15);
-    }
-    body[data-active-tab="hao-quang"] {
-      --section-accent: var(--b2-violet);
-      --section-accent-soft: rgba(181, 152, 255, 0.15);
-      --section-glow: rgba(181, 152, 255, 0.17);
-    }
-    body[data-active-tab="chien-luoc"] {
-      --section-accent: var(--b2-rose);
-      --section-accent-soft: rgba(255, 127, 158, 0.14);
-      --section-glow: rgba(255, 127, 158, 0.16);
-    }
-
-    html {
-      background-color: var(--b2-bg-base);
-      overflow-x: clip;
-    }
-
-    body {
-      background-color: var(--b2-bg-base);
-      background-image:
-        radial-gradient(ellipse 68% 42% at 14% 0%, var(--section-glow) 0%, transparent 62%),
-        radial-gradient(ellipse 52% 38% at 88% 12%, rgba(108, 92, 231, 0.14) 0%, transparent 60%),
-        radial-gradient(ellipse 60% 44% at 50% 100%, rgba(240, 195, 109, 0.07) 0%, transparent 65%),
-        linear-gradient(180deg, #070b16 0%, #090e1c 55%, #060912 100%);
-      color: var(--b2-text);
-      overflow-x: clip;
-      padding-bottom: max(24px, env(safe-area-inset-bottom));
-      transition: background-image 320ms var(--ease-out);
-    }
-
-    /* Refined Star-Rail Header */
-    header {
-      background: rgba(8, 12, 24, 0.90);
-      backdrop-filter: blur(18px) saturate(140%);
-      -webkit-backdrop-filter: blur(18px) saturate(140%);
-      border-bottom: 1px solid var(--b2-border);
-      box-shadow: 0 8px 30px rgba(2, 6, 18, 0.45), inset 0 -1px 0 rgba(255, 255, 255, 0.03);
-      padding: 12px 24px;
-      padding-top: max(12px, env(safe-area-inset-top));
-    }
-
-    header h1 {
-      font-size: 18px;
-      font-weight: 800;
-      letter-spacing: 0.2px;
-      color: #ffffff;
-    }
-
-    .sub-title {
-      color: var(--b2-text-muted);
-      font-size: 12px;
-      letter-spacing: 0.15px;
-    }
-
-    .logo-badge {
-      background: linear-gradient(135deg, var(--b2-gold), var(--b2-gold-deep));
-      color: #120d02;
-      box-shadow: 0 4px 14px rgba(240, 195, 109, 0.28);
-      border-radius: 8px;
-    }
-
-    .search-box input {
-      background: rgba(255, 255, 255, 0.055);
-      border: 1px solid var(--b2-border-strong);
-      border-radius: 10px;
-      color: var(--b2-text);
-      height: 38px;
-    }
-
-    .search-box input::placeholder {
-      color: #8292b2;
-    }
-
-    .search-box input:focus {
-      border-color: var(--section-accent);
-      background: rgba(255, 255, 255, 0.09);
-      box-shadow: 0 0 0 3px var(--section-accent-soft);
-    }
-
-    .filter-select {
-      background: rgba(255, 255, 255, 0.055);
-      border: 1px solid var(--b2-border-strong);
-      border-radius: 10px;
-      color: var(--b2-text);
-      height: 38px;
-      transition: border-color var(--duration-fast), background var(--duration-fast), transform var(--duration-fast);
-    }
-
-    .filter-select:hover {
-      border-color: var(--section-accent);
-      background: rgba(255, 255, 255, 0.09);
-    }
-
-    /* Quieter, more disciplined header CTA hierarchy */
-    .btn-toggle-sidebar {
-      border-radius: 10px;
-      border: 1px solid rgba(56, 232, 255, 0.35);
-      background: linear-gradient(135deg, rgba(16, 36, 62, 0.92), rgba(12, 22, 42, 0.95));
-      color: #9ff3ff;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
-      padding: 8px 16px;
-      min-height: 38px;
-    }
-    .btn-toggle-sidebar::before,
-    .btn-toggle-sidebar::after {
-      display: none !important;
-    }
-    .btn-toggle-sidebar:hover {
-      border-color: var(--b2-cyan);
-      color: #ffffff;
-      background: linear-gradient(135deg, rgba(20, 52, 86, 0.96), rgba(16, 30, 56, 0.98));
-      box-shadow: 0 8px 20px rgba(56, 232, 255, 0.22);
-    }
-
-    .btn-toggle-team {
-      border-radius: 10px;
-      min-height: 38px;
-      box-shadow: 0 6px 18px rgba(240, 195, 109, 0.25);
-    }
-
-    /* Main layout refinement */
-    .app-layout {
-      max-width: 1680px;
-      padding: 20px 24px 36px;
-      gap: 20px;
-    }
-
-    /* Unified Thematic Tab Bar */
-    .page-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      padding: 8px;
-      margin-bottom: 18px;
-      background: rgba(12, 17, 32, 0.84);
-      border: 1px solid var(--b2-border);
-      border-radius: 14px;
-      box-shadow: var(--b2-shadow-card);
-      overflow-x: visible;
-    }
-    .page-tabs::-webkit-scrollbar {
-      display: none;
-    }
-
-    .page-tab-btn {
-      flex: 0 0 auto;
-      scroll-snap-align: start;
-      background: transparent !important;
-      border: 1px solid transparent !important;
-      border-radius: 10px !important;
-      padding: 9px 15px !important;
-      font-size: 13px !important;
-      font-weight: 700 !important;
-      color: var(--b2-text-muted) !important;
-      white-space: nowrap;
-      box-shadow: none !important;
-      transition: color var(--duration-fast) var(--ease-out),
-                  background var(--duration-fast) var(--ease-out),
-                  border-color var(--duration-fast) var(--ease-out),
-                  transform var(--duration-fast) var(--ease-out) !important;
-    }
-    .page-tab-btn::before,
-    .page-tab-btn::after {
-      display: none !important;
-    }
-    .page-tab-btn:hover {
-      color: #ffffff !important;
-      background: rgba(255, 255, 255, 0.06) !important;
-      border-color: var(--b2-border-strong) !important;
-      transform: translateY(-1px);
-    }
-
-    /* Distinct per-tab accent when active */
-    .page-tab-btn[onclick*="'nhan-vat'"].active {
-      color: #e8fcff !important;
-      background: linear-gradient(135deg, rgba(56, 232, 255, 0.22), rgba(56, 103, 214, 0.18)) !important;
-      border-color: rgba(56, 232, 255, 0.55) !important;
-      box-shadow: 0 4px 16px rgba(56, 232, 255, 0.18) !important;
-    }
-    .page-tab-btn[onclick*="'trang-bi'"].active {
-      color: #fff3e5 !important;
-      background: linear-gradient(135deg, rgba(255, 159, 67, 0.24), rgba(214, 112, 34, 0.18)) !important;
-      border-color: rgba(255, 159, 67, 0.55) !important;
-      box-shadow: 0 4px 16px rgba(255, 159, 67, 0.18) !important;
-    }
-    .page-tab-btn[onclick*="'moi-truong'"].active {
-      color: #e9fff2 !important;
-      background: linear-gradient(135deg, rgba(46, 213, 115, 0.22), rgba(22, 138, 76, 0.18)) !important;
-      border-color: rgba(46, 213, 115, 0.52) !important;
-      box-shadow: 0 4px 16px rgba(46, 213, 115, 0.18) !important;
-    }
-    .page-tab-btn[onclick*="'hao-quang'"].active {
-      color: #f3edff !important;
-      background: linear-gradient(135deg, rgba(181, 152, 255, 0.24), rgba(108, 92, 231, 0.2)) !important;
-      border-color: rgba(181, 152, 255, 0.55) !important;
-      box-shadow: 0 4px 16px rgba(181, 152, 255, 0.2) !important;
-    }
-    .page-tab-btn[onclick*="'chien-luoc'"].active {
-      color: #ffedf2 !important;
-      background: linear-gradient(135deg, rgba(255, 127, 158, 0.22), rgba(240, 195, 109, 0.16)) !important;
-      border-color: rgba(255, 127, 158, 0.52) !important;
-      box-shadow: 0 4px 16px rgba(255, 127, 158, 0.18) !important;
-    }
-    .page-tab-btn.page-tab-btn-team {
-      margin-left: auto;
-      color: #171002 !important;
-      background: linear-gradient(135deg, var(--b2-gold), #e67e22) !important;
-      border-color: rgba(255, 224, 150, 0.65) !important;
-      box-shadow: 0 4px 14px rgba(240, 195, 109, 0.25) !important;
-    }
-    .page-tab-btn.page-tab-btn-team:hover {
-      color: #0b0800 !important;
-      filter: brightness(1.06);
-      box-shadow: 0 8px 20px rgba(240, 195, 109, 0.36) !important;
-    }
-
-    /* Section-specific themed containers & subtle header accents */
-    .tier-row,
-    .equip-tier-row,
-    .cl-tier-row,
-    .env-tier-row,
-    .aura-tier-row {
-      background: var(--b2-surface);
-      border: 1px solid var(--b2-border);
-      border-radius: 14px;
-      box-shadow: var(--b2-shadow-card);
-      transition: border-color var(--duration-base) var(--ease-out),
-                  box-shadow var(--duration-base) var(--ease-out);
-    }
-    .tier-row:hover,
-    .equip-tier-row:hover,
-    .cl-tier-row:hover,
-    .env-tier-row:hover,
-    .aura-tier-row:hover {
-      border-color: var(--b2-border-strong);
-      box-shadow: 0 12px 30px rgba(2, 6, 18, 0.56);
-    }
-
-    #section-lo-trinh {
-      --section-accent: var(--b2-gold);
-    }
-    #section-trang-bi {
-      --section-accent: var(--b2-orange);
-    }
-    #section-moi-truong {
-      --section-accent: var(--b2-emerald);
-    }
-    #section-hao-quang {
-      --section-accent: var(--b2-violet);
-    }
-    #section-chien-luoc {
-      --section-accent: var(--b2-rose);
-    }
-
-    /* Polished sub-tabs for Chiến Lược (Bạc / Vàng / Sắc Màu) */
-    .cl-tab-btn {
-      border-radius: 10px;
-      border: 1px solid var(--b2-border-strong);
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--b2-text-muted);
-      transition: all var(--duration-fast) var(--ease-out);
-    }
-    .cl-tab-btn:hover {
-      color: #fff;
-      background: rgba(255, 255, 255, 0.09);
-    }
-
-    /* Smooth section entrance */
-    .page-section.active {
-      animation: b2SectionFade 240ms var(--ease-out);
-    }
-    @keyframes b2SectionFade {
-      from {
-        opacity: 0;
-        transform: translateY(6px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    /* Elevated Sidebar & Team Drawer */
-    .links-sidebar,
-    .team-sidebar {
-      background: var(--b2-surface-strong);
-      border-color: var(--b2-border);
-      box-shadow: var(--b2-shadow-elev);
-    }
-
-    /* Polished Modals */
-    .modal-backdrop {
-      background: rgba(3, 6, 14, 0.78);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-    }
-    .modal-box,
-    .team-modal-box {
-      background: linear-gradient(180deg, #131a2f 0%, #0d1222 100%);
-      border: 1px solid var(--b2-border-strong);
-      border-radius: 18px;
-      box-shadow: var(--b2-shadow-elev);
-    }
-    .modal-header,
-    .team-modal-header {
-      border-bottom: 1px solid var(--b2-border);
-      background: rgba(255, 255, 255, 0.025);
-    }
-
-    /* Subtle hover feedback for cards */
-    .char-card,
-    .equip-card,
-    .env-card,
-    .aura-card,
-    .cl-card {
-      transition: transform var(--duration-fast) var(--ease-out),
-                  border-color var(--duration-fast) var(--ease-out),
-                  box-shadow var(--duration-fast) var(--ease-out);
-    }
-    .char-card:hover,
-    .equip-card:hover,
-    .env-card:hover,
-    .aura-card:hover,
-    .cl-card:hover {
-      transform: translateY(-2px);
-      border-color: var(--section-accent);
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.42);
-    }
-
-    /* Bottom Search Bar & Back-to-Top Safe-Area Polish */
-    .bottom-search-bar {
-      background: rgba(9, 13, 25, 0.94);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-top: 1px solid var(--b2-border);
-      padding-bottom: max(12px, env(safe-area-inset-bottom));
-    }
-
-    /* Subtle Beta 2 badge in footer/header */
-    .b2-pill {
-      display: inline-flex;
-      align-items: center;
-      padding: 2px 8px;
-      margin-left: 8px;
-      border-radius: 999px;
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: 0.6px;
-      text-transform: uppercase;
-      color: var(--b2-gold);
-      background: rgba(240, 195, 109, 0.14);
-      border: 1px solid rgba(240, 195, 109, 0.4);
-      vertical-align: middle;
-    }
-
-    /* Harmonize Lộ Trình button font with Beta 2 */
-    .btn-lotrinh {
-      font-family: inherit !important;
-      border-radius: 9px !important;
-      border: 1px solid rgba(255, 224, 150, 0.45) !important;
-      padding: 7px 14px !important;
-      font-size: 12.5px !important;
-      letter-spacing: 0.2px;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.25) !important;
-    }
-
-    /* =====================================================================
-       MOBILE & TABLET OPTIMIZATION (Fixed: no giant sticky header!)
-       ===================================================================== */
-    @media (max-width: 1024px) {
-      header {
-        padding: 10px 14px;
-        gap: 10px;
-      }
-      .app-layout {
-        padding: 12px 12px 84px;
-        gap: 14px;
-      }
-    }
-
-    @media (max-width: 768px) {
-      /* CRITICAL: unstick header on mobile so content is NEVER covered! */
-      header {
-        position: static !important;
-        top: auto !important;
-        z-index: auto !important;
-        padding: 10px 12px !important;
-        padding-top: max(10px, env(safe-area-inset-top)) !important;
-        gap: 8px !important;
-      }
-
-      /* Hide duplicate top search box on mobile (fixed bottom-search-bar handles search) */
-      header .search-box {
-        display: none !important;
-      }
-
-      /* Compact Logo + Title row */
-      .logo-group {
-        width: 100% !important;
-        display: flex !important;
-        flex-wrap: wrap !important;
-        align-items: center !important;
-        justify-content: flex-start !important;
-        gap: 8px !important;
-      }
-      .logo-group > div {
-        flex: 1 1 calc(100% - 86px);
-        min-width: 0;
-      }
-      .logo-badge {
-        padding: 4px 9px !important;
-        font-size: 11px !important;
-        flex-shrink: 0;
-      }
-      header h1 {
-        font-size: 14.5px !important;
-        line-height: 1.25 !important;
-        margin: 0 !important;
-      }
-      .sub-title {
-        font-size: 10.5px !important;
-        line-height: 1.25 !important;
-        margin-top: 2px !important;
-      }
-      .b2-pill {
-        font-size: 9px !important;
-        padding: 1px 6px !important;
-        margin-left: 4px !important;
-      }
-      .btn-lotrinh {
-        width: 100% !important;
-        justify-content: center !important;
-        min-height: 36px !important;
-        padding: 6px 12px !important;
-        font-size: 12px !important;
-      }
-
-      /* Compact 2-column controls grid (stays 2-column even on small phones) */
-      .controls {
-        width: 100% !important;
-        display: grid !important;
-        grid-template-columns: 1fr 1fr !important;
-        gap: 6px !important;
-      }
-      .controls .filter-select,
-      .controls .btn-toggle-sidebar,
-      .controls .btn-toggle-team {
-        width: 100% !important;
-        height: auto !important;
-        min-height: 38px !important;
-        padding: 6px 8px !important;
-        font-size: 12px !important;
-        justify-content: center !important;
-        text-align: center !important;
-        white-space: nowrap !important;
-        overflow: hidden !important;
-        text-overflow: ellipsis !important;
-      }
-
-      /* Main layout: plenty of breathing room above bottom search bar */
-      .app-layout {
-        padding: 10px 8px calc(76px + env(safe-area-inset-bottom)) !important;
-        grid-template-columns: 1fr !important;
-        gap: 10px !important;
-      }
-
-      /* Show ALL tabs fully in wrapped grid on mobile (no hidden scroll strip) */
-      .page-tabs {
-        display: grid !important;
-        grid-template-columns: 1fr 1fr !important;
-        padding: 6px !important;
-        gap: 6px !important;
-        margin-bottom: 10px !important;
-        border-radius: 11px !important;
-        overflow-x: visible !important;
-      }
-      .page-tab-btn {
-        width: 100% !important;
-        min-height: 38px !important;
-        padding: 6px 8px !important;
-        font-size: 11.5px !important;
-        white-space: normal !important;
-        text-align: center !important;
-        justify-content: center !important;
-        line-height: 1.25 !important;
-      }
-      .page-tab-btn.page-tab-btn-team {
-        margin-left: 0 !important;
-        grid-column: 1 / -1 !important;
-      }
-
-      /* Stack tier badge cleanly on top of cards */
-      .tier-row,
-      .equip-tier-row {
-        flex-direction: column !important;
-        min-height: 0 !important;
-        border-radius: 11px !important;
-        margin-bottom: 8px !important;
-      }
-      .tier-badge-col,
-      .equip-tier-label {
-        width: 100% !important;
-        min-width: 100% !important;
-        flex-direction: row !important;
-        justify-content: space-between !important;
-        align-items: center !important;
-        padding: 6px 12px !important;
-        text-align: left !important;
-      }
-      .tier-title-main {
-        font-size: 15px !important;
-      }
-      .tier-title-sub {
-        margin-top: 0 !important;
-        font-size: 10.5px !important;
-      }
-      .tier-cards-col {
-        padding: 8px !important;
-        gap: 8px !important;
-        justify-content: flex-start !important;
-      }
-      .char-card {
-        width: 68px !important;
-      }
-
-      /* Sleek bottom search bar (never eats too much height) */
-      .bottom-search-bar {
-        padding: 7px 10px max(8px, env(safe-area-inset-bottom)) !important;
-      }
-      .bottom-search-input {
-        height: 38px !important;
-        font-size: 16px !important; /* prevents iOS Safari zoom on focus */
-      }
-
-      /* Keep back-to-top cleanly above bottom search bar */
-      .back-to-top-btn {
-        bottom: calc(62px + env(safe-area-inset-bottom)) !important;
-        right: 10px !important;
-        width: 40px !important;
-        height: 40px !important;
-      }
-
-      /* Full-width bottom-sheet modals on phones */
-      .modal-backdrop {
-        align-items: flex-end !important;
-        padding: 0 !important;
-      }
-      .modal-box,
-      .team-modal-box {
-        width: 100% !important;
-        max-width: 100% !important;
-        max-height: 90dvh !important;
-        border-radius: 16px 16px 0 0 !important;
-        border-bottom: none !important;
-      }
-      .modal-body,
-      .team-modal-body {
-        padding: 12px 14px max(18px, env(safe-area-inset-bottom)) !important;
-      }
-      .btn-close-modal {
-        min-width: 38px;
-        min-height: 38px;
-      }
-
-      /* Full-width Team Drawer on phones */
-      .team-sidebar {
-        width: 100vw !important;
-        max-width: 100vw !important;
-      }
-
-      .team-equip-two-col {
-        flex-direction: column;
-      }
-      .team-code-bar {
-        flex-direction: column;
-        align-items: stretch;
-      }
-      .btn-copy-team-code {
-        width: 100%;
-        justify-content: center;
-        min-height: 40px;
-      }
-    }
-
-    @media (max-width: 380px) {
-      .b2-pill {
-        display: none !important;
-      }
-      .controls .btn-toggle-sidebar,
-      .controls .btn-toggle-team,
-      .controls .filter-select {
-        font-size: 11px !important;
-        padding: 5px 6px !important;
-      }
-      .char-card {
-        width: 64px !important;
-      }
-    }
-
-    /* =====================================================================
-       TIERLIST PHỤ TỐ — Theme, Cards, Ranker / Drag-and-Drop
-       ===================================================================== */
-    body[data-active-tab="phu-to"] {
-      --section-accent: #ff6b6b;
-      --section-accent-soft: rgba(255, 107, 107, 0.16);
-      --section-glow: rgba(255, 92, 92, 0.17);
-    }
-    .page-tab-btn[onclick*="'phu-to'"].active {
-      color: #fff0f0 !important;
-      background: linear-gradient(135deg, rgba(255, 107, 107, 0.25), rgba(192, 57, 43, 0.22)) !important;
-      border-color: rgba(255, 107, 107, 0.58) !important;
-      box-shadow: 0 4px 16px rgba(255, 107, 107, 0.2) !important;
-    }
-
-    #section-phu-to {
-      --section-accent: #ff6b6b;
-      padding: 0 0 28px;
-    }
-    .pt-header-panel {
-      background: var(--b2-surface);
-      border: 1px solid var(--b2-border);
-      border-radius: 14px;
-      padding: 16px 18px;
-      margin-bottom: 16px;
-      box-shadow: var(--b2-shadow-card);
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .pt-header-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .pt-title-group h2 {
-      font-size: 19px;
-      font-weight: 800;
-      color: #fff;
-      margin: 0;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .pt-subtitle {
-      font-size: 12.5px;
-      color: var(--b2-text-muted);
-      margin-top: 3px;
-    }
-    .pt-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-    .pt-search-input {
-      flex: 1 1 220px;
-      min-width: 180px;
-      height: 38px;
-      padding: 0 14px;
-      border-radius: 10px;
-      border: 1px solid var(--b2-border-strong);
-      background: rgba(255, 255, 255, 0.055);
-      color: var(--b2-text);
-      font-size: 13px;
-      outline: none;
-    }
-    .pt-search-input:focus {
-      border-color: #ff6b6b;
-      box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.16);
-    }
-    .pt-btn {
-      height: 38px;
-      padding: 0 14px;
-      border-radius: 10px;
-      border: 1px solid var(--b2-border-strong);
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--b2-text);
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      white-space: nowrap;
-      transition: transform var(--duration-fast) var(--ease-out),
-                  background var(--duration-fast),
-                  border-color var(--duration-fast);
-    }
-    .pt-btn:hover {
-      background: rgba(255, 255, 255, 0.12);
-      border-color: rgba(255, 255, 255, 0.3);
-      transform: translateY(-1px);
-    }
-    .pt-btn-edit.active {
-      background: linear-gradient(135deg, #ff6b6b, #c0392b);
-      border-color: rgba(255, 160, 160, 0.7);
-      color: #fff;
-      box-shadow: 0 4px 16px rgba(255, 107, 107, 0.32);
-    }
-    .pt-btn-gold {
-      background: rgba(240, 195, 109, 0.15);
-      border-color: rgba(240, 195, 109, 0.45);
-      color: #ffe29a;
-    }
-    .pt-edit-bar {
-      display: none;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      padding-top: 10px;
-      border-top: 1px solid var(--b2-border);
-      font-size: 12px;
-      color: var(--b2-text-muted);
-    }
-    #section-phu-to.edit-mode .pt-edit-bar {
-      display: flex;
-    }
-    .pt-edit-hint {
-      flex: 1 1 260px;
-      color: #ffd5d5;
-    }
-    .pt-toast {
-      display: none;
-      padding: 6px 12px;
-      border-radius: 8px;
-      background: rgba(46, 213, 115, 0.16);
-      border: 1px solid rgba(46, 213, 115, 0.45);
-      color: #9effc2;
-      font-size: 12px;
-      font-weight: 700;
-    }
-    .pt-toast.show {
-      display: inline-flex;
-      align-items: center;
-    }
-
-    /* Tier Rows */
-    .pt-tiers {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .pt-tier-row {
-      display: flex;
-      align-items: stretch;
-      min-height: 112px;
-      background: var(--b2-surface);
-      border: 1px solid var(--b2-border);
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: var(--b2-shadow-card);
-      transition: border-color 180ms ease, background 180ms ease;
-    }
-    .pt-tier-row.drag-over {
-      border-color: #ff6b6b !important;
-      background: rgba(255, 107, 107, 0.1) !important;
-      box-shadow: 0 0 0 2px rgba(255, 107, 107, 0.45);
-    }
-    .pt-tier-badge {
-      width: 128px;
-      min-width: 128px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 12px 8px;
-      color: #fff;
-      font-weight: 900;
-      user-select: none;
-      flex-shrink: 0;
-    }
-    .pt-tier-badge .pt-tier-name {
-      font-size: 26px;
-      line-height: 1.05;
-      letter-spacing: 0.8px;
-      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
-    }
-    .pt-tier-badge .pt-tier-sub {
-      font-size: 10.5px;
-      font-weight: 700;
-      opacity: 0.92;
-      margin-top: 4px;
-    }
-    .pt-tier-badge .pt-tier-count {
-      margin-top: 6px;
-      font-size: 10.5px;
-      font-weight: 800;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: rgba(0, 0, 0, 0.28);
-      font-variant-numeric: tabular-nums;
-    }
-    .pt-tier-badge.tier-SSS { background: linear-gradient(135deg, #ff3838 0%, #8c0a17 100%); }
-    .pt-tier-badge.tier-S   { background: linear-gradient(135deg, #ff6b6b 0%, #c0392b 100%); }
-    .pt-tier-badge.tier-A   { background: linear-gradient(135deg, #ff9f43 0%, #c85a17 100%); }
-    .pt-tier-badge.tier-B   { background: linear-gradient(135deg, #3867d6 0%, #1e3799 100%); }
-    .pt-tier-badge.tier-C   { background: linear-gradient(135deg, #20bf6b 0%, #0b7a5e 100%); }
-    .pt-tier-badge.tier-pool { background: linear-gradient(135deg, #4b5563 0%, #27303f 100%); }
-
-    .pt-tier-cards {
-      flex: 1;
-      display: flex;
-      flex-wrap: wrap;
-      align-content: flex-start;
-      gap: 10px;
-      padding: 12px 14px;
-      min-height: 112px;
-    }
-    .pt-empty-drop {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 76px;
-      font-size: 12.5px;
-      color: rgba(152, 168, 199, 0.65);
-      border: 1px dashed rgba(255, 255, 255, 0.12);
-      border-radius: 10px;
-      padding: 8px 12px;
-      text-align: center;
-    }
-
-    /* Individual Phụ Tố Card */
-    .pt-card {
-      width: 112px;
-      background: rgba(12, 17, 32, 0.92);
-      border: 1px solid var(--b2-border-strong);
-      border-radius: 10px;
-      padding: 7px 6px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 5px;
-      cursor: pointer;
-      position: relative;
-      transition: transform var(--duration-fast) var(--ease-out),
-                  border-color var(--duration-fast),
-                  box-shadow var(--duration-fast);
-    }
-    .pt-card:hover {
-      transform: translateY(-2px);
-      border-color: #ff6b6b;
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.48);
-    }
-    #section-phu-to.edit-mode .pt-card {
-      cursor: grab;
-    }
-    .pt-card.dragging {
-      opacity: 0.45;
-      transform: scale(0.95);
-    }
-    .pt-card-img-wrap {
-      width: 58px;
-      height: 58px;
-      border-radius: 8px;
-      overflow: hidden;
-      background: rgba(255, 255, 255, 0.04);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
-    .pt-card-img-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      pointer-events: none;
-    }
-    .pt-card-num {
-      position: absolute;
-      top: 3px;
-      left: 3px;
-      font-size: 9px;
-      font-weight: 800;
-      color: #fff;
-      background: rgba(0, 0, 0, 0.72);
-      padding: 1px 4px;
-      border-radius: 4px;
-      font-variant-numeric: tabular-nums;
-      line-height: 1.2;
-    }
-    .pt-card-name {
-      font-size: 11px;
-      font-weight: 700;
-      color: #e8eefc;
-      text-align: center;
-      line-height: 1.22;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      width: 100%;
-      min-height: 27px;
-    }
-    .pt-quick-tiers {
-      display: none;
-      width: 100%;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 2px;
-      margin-top: 2px;
-    }
-    #section-phu-to.edit-mode .pt-quick-tiers {
-      display: grid;
-    }
-    .pt-qt-btn {
-      border: none;
-      border-radius: 4px;
-      padding: 3px 0;
-      font-size: 9px;
-      font-weight: 900;
-      color: #fff;
-      cursor: pointer;
-      opacity: 0.72;
-      transition: opacity 120ms, transform 120ms;
-    }
-    .pt-qt-btn:hover,
-    .pt-qt-btn.current {
-      opacity: 1;
-      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.8);
-    }
-    .pt-qt-btn.qt-SSS { background: #9b111e; }
-    .pt-qt-btn.qt-S   { background: #e04f3e; }
-    .pt-qt-btn.qt-A   { background: #d35400; }
-    .pt-qt-btn.qt-B   { background: #2e55c4; }
-    .pt-qt-btn.qt-C   { background: #148f60; }
-
-    /* Modal Tier Picker */
-    .pt-modal-picker {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 14px;
-      padding-top: 14px;
-      border-top: 1px solid var(--b2-border);
-    }
-    .pt-modal-picker-label {
-      width: 100%;
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--b2-text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-    }
-    .pt-pick-btn {
-      flex: 1 1 60px;
-      min-height: 38px;
-      border-radius: 8px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      font-size: 13px;
-      font-weight: 900;
-      color: #fff;
-      cursor: pointer;
-      transition: transform 120ms, filter 120ms;
-    }
-    .pt-pick-btn:hover { transform: translateY(-1px); filter: brightness(1.1); }
-    .pt-pick-btn.active { box-shadow: 0 0 0 2px #fff; }
-    .pt-pick-SSS { background: linear-gradient(135deg, #ff3838, #8c0a17); }
-    .pt-pick-S   { background: linear-gradient(135deg, #ff6b6b, #c0392b); }
-    .pt-pick-A   { background: linear-gradient(135deg, #ff9f43, #c85a17); }
-    .pt-pick-B   { background: linear-gradient(135deg, #3867d6, #1e3799); }
-    .pt-pick-C   { background: linear-gradient(135deg, #20bf6b, #0b7a5e); }
-    .pt-pick-pool{ background: linear-gradient(135deg, #4b5563, #27303f); }
-
-    @media (max-width: 768px) {
-      .pt-header-panel {
-        padding: 12px;
-      }
-      .pt-title-group h2 {
-        font-size: 16px;
-      }
-      .pt-tier-row {
-        flex-direction: column;
-        min-height: 0;
-      }
-      .pt-tier-badge {
-        width: 100%;
-        min-width: 100%;
-        flex-direction: row;
-        justify-content: space-between;
-        padding: 8px 14px;
-        text-align: left;
-      }
-      .pt-tier-badge .pt-tier-name { font-size: 20px; }
-      .pt-tier-badge .pt-tier-sub { margin-top: 0; margin-left: 8px; }
-      .pt-tier-badge .pt-tier-count { margin-top: 0; }
-      .pt-tier-cards {
-        padding: 8px;
-        gap: 8px;
-        justify-content: flex-start;
-      }
-      .pt-card {
-        width: calc(33.333% - 6px);
-        min-width: 92px;
-        padding: 6px 4px;
-      }
-      .pt-card-img-wrap {
-        width: 52px;
-        height: 52px;
-      }
-      .pt-qt-btn {
-        padding: 5px 0;
-        font-size: 9.5px;
-      }
-    }
-
-
-    /* =====================================================================
-       UNIVERSAL TIER RANKER (Bottom icon-only bar across all tier lists)
-       ===================================================================== */
-    .pt-btn-edit,
-    #section-phu-to .pt-edit-bar {
-      display: none !important;
-    }
-
-    .global-tier-rank-wrap {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 8px;
-      padding: 18px 16px 32px;
-      margin: 8px auto 0;
-      width: 100%;
-    }
-    .gtr-icon-btn {
-      width: 40px;
-      height: 40px;
-      border-radius: 999px;
-      border: 1px solid var(--b2-border-strong);
-      background: rgba(16, 22, 39, 0.85);
-      color: var(--b2-text-muted);
-      font-size: 16px;
-      line-height: 1;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
-      transition: transform 150ms var(--ease-out),
-                  background 150ms ease,
-                  border-color 150ms ease,
-                  color 150ms ease,
-                  box-shadow 150ms ease;
-    }
-    .gtr-icon-btn:hover {
-      transform: translateY(-2px);
-      color: #fff;
-      border-color: var(--section-accent);
-      background: rgba(25, 34, 58, 0.96);
-    }
-    .gtr-icon-btn.active {
-      background: linear-gradient(135deg, #ff6b6b, #c0392b);
-      border-color: rgba(255, 180, 180, 0.75);
-      color: #fff;
-      box-shadow: 0 6px 20px rgba(255, 107, 107, 0.38);
-    }
-    .gtr-extra-tools {
-      display: none;
-      align-items: center;
-      gap: 8px;
-    }
-    body.global-tier-edit .gtr-extra-tools {
-      display: inline-flex;
-    }
-    .gtr-toast {
-      position: fixed;
-      left: 50%;
-      bottom: 84px;
-      transform: translateX(-50%) translateY(10px);
-      padding: 7px 14px;
-      border-radius: 999px;
-      background: rgba(14, 22, 38, 0.96);
-      border: 1px solid rgba(46, 213, 115, 0.5);
-      color: #9effc2;
-      font-size: 12px;
-      font-weight: 700;
-      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55);
-      opacity: 0;
-      pointer-events: none;
-      z-index: 1200;
-      transition: opacity 180ms ease, transform 180ms ease;
-      white-space: nowrap;
-    }
-    .gtr-toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
-
-    /* Visual cues during edit mode for all non-Phu-To lists */
-    body.global-tier-edit :is(.char-card, .equip-card, .env-detail-card, .aura-detail-card, .basic-detail-card) {
-      cursor: grab !important;
-      outline: 1px dashed rgba(255, 255, 255, 0.24);
-      outline-offset: 2px;
-    }
-    body.global-tier-edit :is(.char-card, .equip-card, .env-detail-card, .aura-detail-card, .basic-detail-card):hover {
-      outline-color: var(--section-accent);
-    }
-    body.global-tier-edit .tier-row.gtr-drag-over {
-      border-color: var(--section-accent) !important;
-      box-shadow: 0 0 0 2px var(--section-accent-soft), 0 10px 24px rgba(0, 0, 0, 0.45) !important;
-    }
-    body.global-tier-edit .gtr-dragging {
-      opacity: 0.4;
-      transform: scale(0.95);
-    }
-
-    /* Compact mobile tier picker sheet */
-    .gtr-picker-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      z-index: 1300;
-      background: rgba(3, 6, 14, 0.72);
-      backdrop-filter: blur(6px);
-      align-items: flex-end;
-      justify-content: center;
-      padding: 16px;
-    }
-    .gtr-picker-backdrop.open {
-      display: flex;
-    }
-    .gtr-picker-sheet {
-      width: 100%;
-      max-width: 480px;
-      background: linear-gradient(180deg, #151c33 0%, #0d1222 100%);
-      border: 1px solid var(--b2-border-strong);
-      border-radius: 16px;
-      padding: 16px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.75);
-      margin-bottom: env(safe-area-inset-bottom);
-    }
-    .gtr-picker-title {
-      font-size: 13.5px;
-      font-weight: 800;
-      color: #fff;
-      margin-bottom: 12px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-    }
-    .gtr-picker-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(90px, 1fr));
-      gap: 8px;
-    }
-    .gtr-picker-btn {
-      min-height: 40px;
-      padding: 6px 10px;
-      border-radius: 9px;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      background: rgba(255, 255, 255, 0.06);
-      color: #eef2fb;
-      font-size: 12px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-    .gtr-picker-btn.current {
-      border-color: var(--section-accent);
-      background: var(--section-accent-soft);
-      color: #fff;
-    }
-
-    @media (max-width: 768px) {
-      .global-tier-rank-wrap {
-        padding: 14px 12px calc(76px + env(safe-area-inset-bottom));
-      }
-    }
-
-
-    /* =====================================================================
-       TEAM SIDEBAR SPLIT BOARDS + ACTIVE/INACTIVE SYNERGY + TEAM NOTES
-       ===================================================================== */
-    .team-board-group {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-bottom: 10px;
-    }
-    .team-board-header {
-      width: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      padding: 9px 12px;
-      border-radius: 10px;
-      border: 1px solid var(--b2-border-strong);
-      background: rgba(255, 255, 255, 0.05);
-      color: #f3f6fc;
-      font-size: 12.5px;
-      font-weight: 800;
-      cursor: pointer;
-      transition: background 150ms ease, border-color 150ms ease;
-    }
-    .team-board-header:hover {
-      background: rgba(255, 255, 255, 0.09);
-      border-color: var(--b2-gold);
-    }
-    .team-board-header.board-rank {
-      border-color: rgba(240, 195, 109, 0.38);
-      background: linear-gradient(135deg, rgba(240, 195, 109, 0.14), rgba(20, 26, 44, 0.85));
-    }
-    .team-board-header.board-def {
-      border-color: rgba(56, 232, 255, 0.32);
-      background: linear-gradient(135deg, rgba(56, 232, 255, 0.12), rgba(20, 26, 44, 0.85));
-    }
-    .team-board-header-left {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      min-width: 0;
-    }
-    .team-board-count {
-      font-size: 10.5px;
-      font-weight: 800;
-      padding: 1px 7px;
-      border-radius: 999px;
-      background: rgba(0, 0, 0, 0.35);
-      color: var(--b2-text-muted);
-      font-variant-numeric: tabular-nums;
-    }
-    .team-board-chevron {
-      font-size: 11px;
-      font-weight: 800;
-      color: #dce6fb;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 999px;
-      padding: 3px 9px;
-      white-space: nowrap;
-      flex-shrink: 0;
-      transition: background 150ms ease, border-color 150ms ease;
-    }
-    .team-board-header:hover .team-board-chevron {
-      background: rgba(255, 255, 255, 0.16);
-      border-color: rgba(255, 255, 255, 0.32);
-    }
-    .team-board-body {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    .team-board-group.collapsed .team-board-body {
-      display: none;
-    }
-    .team-board-empty {
-      padding: 14px 12px;
-      border-radius: 9px;
-      border: 1px dashed rgba(255, 255, 255, 0.14);
-      color: var(--b2-text-muted);
-      font-size: 12px;
-      text-align: center;
-      background: rgba(255, 255, 255, 0.02);
-    }
-
-    /* Active vs Inactive Synergy styling */
-    .synergy-tier-req {
-      font-size: 10.5px;
-      font-weight: 700;
-      color: #a9b8d4;
-      margin-left: 2px;
-      font-variant-numeric: tabular-nums;
-    }
-    .synergy-inactive-details {
-      margin-top: 8px;
-    }
-    .synergy-inactive-details summary {
-      font-size: 11.5px;
-      color: var(--b2-text-muted);
-      cursor: pointer;
-      user-select: none;
-      padding: 3px 2px;
-    }
-    .synergy-inactive-details summary:hover {
-      color: #dce4f5;
-    }
-    .board-synergy-banner.inactive {
-      margin-top: 6px;
-      background: rgba(12, 14, 24, 0.55);
-      border-color: rgba(255, 255, 255, 0.08);
-      box-shadow: none;
-    }
-    .synergy-item.inactive {
-      opacity: 0.52;
-      filter: grayscale(0.45);
-    }
-    .synergy-item.inactive .synergy-diamond {
-      background: #3a4155;
-      box-shadow: none;
-    }
-
-    /* Team Notes Box */
-    .team-note-box {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--b2-border-strong);
-      border-radius: 10px;
-      padding: 12px 14px;
-    }
-    .team-note-text {
-      font-size: 13px;
-      line-height: 1.55;
-      color: #e4eaf7;
-      white-space: pre-wrap;
-    }
-    .team-note-placeholder {
-      font-size: 12.5px;
-      color: var(--b2-text-muted);
-      font-style: italic;
-    }
-
-  </style>
-
 </head>
-<body data-active-tab="nhan-vat">
+<body>
 
   <!-- Header -->
   <header>
     <div class="logo-group">
       <a href="https://hanatucie.github.io/HANATUCIE/" target="_blank" rel="noopener noreferrer" class="logo-badge" title="Mở MyInfo (https://hanatucie.github.io/HANATUCIE/)">MyInfo</a>
       <div>
-        <h1>Honkai: Star Rail — Bảng Xếp Hạng & Sổ Tay Liên Kết <span class="b2-pill">Beta 2</span></h1>
+        <h1>Honkai: Star Rail — Bảng Xếp Hạng & Sổ Tay Liên Kết</h1>
         <div class="sub-title">Bảng tierlist sẽ được cập nhật theo phiên bản. Phiên bản hiện tại: 4.7</div>
       </div>
       <button class="btn-lotrinh" onclick="switchPageTab('lo-trinh')" title="Mở Lộ Trình 5 vàng 3 sao" type="button">🏆 Lộ Trình 5 vàng 3 sao</button>
@@ -4314,7 +2947,6 @@
     <button class="page-tab-btn" onclick="switchPageTab('moi-truong')" type="button">🌐 Tierlist Môi Trường Đầu Tư</button>
     <button class="page-tab-btn" onclick="switchPageTab('hao-quang')" type="button">✨ Tierlist Hào Quang</button>
     <button class="page-tab-btn" onclick="switchPageTab('chien-luoc')" type="button">📈 Tierlist Chiến Lược Đầu Tư</button>
-    <button class="page-tab-btn" onclick="switchPageTab('phu-to')" type="button">⚠️ Tierlist Phụ Tố</button>
     <button class="page-tab-btn page-tab-btn-team" onclick="toggleTeamSidebar()" title="Mở danh sách xếp hạng 20 đội hình" type="button">🏆 Xếp Hạng Đội Hình</button>
   </nav>
 
@@ -13603,33 +12235,6 @@
   </div>
 
 
-
-  <!-- ===== TIERLIST PHỤ TỐ ===== -->
-  <div class="page-section" id="section-phu-to">
-    <div class="pt-header-panel">
-      <div class="pt-header-top">
-        <div class="pt-title-group">
-          <h2>⚠️ Tierlist Phụ Tố <span class="b2-pill" id="ptCountBadge">52 Phụ Tố</span></h2>
-          <div class="pt-subtitle">Xếp mức độ khó chịu / nguy hiểm của 52 Phụ Tố theo 4 mức: SSS · S · A · B · C. Bấm vào thẻ để xem chi tiết hoặc bật Chế độ Xếp Tier để tự sắp xếp.</div>
-        </div>
-        <div class="pt-toolbar">
-          <input type="text" id="ptSearchInput" class="pt-search-input" placeholder="Tìm tên, mô tả hoặc vị trí (H1C1)..." aria-label="Tìm kiếm phụ tố" oninput="renderPhuToBoard()">
-          <button type="button" id="ptEditToggleBtn" class="pt-btn pt-btn-edit" onclick="togglePhuToEditMode()">✏️ Chế độ Xếp Tier</button>
-          <span id="ptToast" class="pt-toast" role="status" aria-live="polite"></span>
-        </div>
-      </div>
-      <div class="pt-edit-bar">
-        <span class="pt-edit-hint">💡 Kéo thả thẻ vào hàng <b>SSS / S / A / B / C</b> hoặc bấm nút tier ngay dưới mỗi thẻ (tự lưu trên máy này). Xếp xong bấm <b>Copy JSON</b> để chốt bản chính thức!</span>
-        <button type="button" class="pt-btn pt-btn-gold" onclick="copyPhuToJSON()">📋 Copy JSON</button>
-        <button type="button" class="pt-btn" onclick="importPhuToJSON()">📥 Nhập JSON</button>
-        <button type="button" class="pt-btn" onclick="moveAllPhuToToPool()">🧹 Đưa hết về Kho</button>
-        <button type="button" class="pt-btn" onclick="resetPhuToTiers()">🔄 Đặt lại</button>
-      </div>
-    </div>
-
-    <div class="pt-tiers" id="ptTiersContainer"></div>
-  </div>
-
     <!-- Character Detail Modal -->
   <div class="modal-backdrop" id="charModalBackdrop" role="dialog" aria-modal="true" aria-label="Chi tiết nhân vật" onclick="handleBackdropClick(event, 'charModalBackdrop')">
     <div class="modal-box" id="charModalBox">
@@ -14088,46 +12693,43 @@
     const TEAMS = [
   {
     "id": "team_1",
-    "group": "rank",
-    "board": 1,
-    "name": "Team Silver wolf E0",
+    "name": "Nuke Phainon",
     "rank": 1,
-    "code": "##NoXnO6fUNxCJgeqdID+4gxoM6XjgQAS8u5KSrF0vKKo=##",
-    "counter": "1/7",
-    "note": "Hãy nâng sói lên 3s sớm từ vị diện 2. Ưu tiên chọn các chip như Sao chép, điểm ẩn. Đặc biệt auto pick chip heo và găng tay.",
+    "code": "NUKE-PHAINON-01",
+    "counter": "1/20",
     "tren_san": [
-      32,
-      33,
-      59,
-      41
+      7,
+      18,
+      38,
+      39
     ],
     "du_bi": [
-      34,
-      60,
-      19,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
+      21,
+      22,
+      35,
+      36,
+      41,
+      46,
+      57,
+      13,
+      42
     ],
     "tren_stars": [
+      4,
       3,
-      1,
-      1,
-      1
+      4,
+      4
     ],
     "du_stars": [
       1,
-      1,
-      1,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      3,
+      1
     ],
     "equip_basic": [
       null,
@@ -14143,57 +12745,92 @@
     ],
     "tren_gear": [
       [
-        "154_con_bao_hoa_luc.png",
-        "154_con_bao_hoa_luc.png",
-        "164_mat_na_chua_xuong_danh.png"
+        "134_canh_quat_xoan_toc_do_anh_sang_dac_quyen.png",
+        "188_huy_hieu_nha_du_hanh.png",
+        "190_huy_hieu_thuong_hoi_astropolis.png"
       ],
       [
-        "132_dong_co_vinh_cuu.png"
+        "188_huy_hieu_nha_du_hanh.png",
+        "152_dong_co_vinh_cuu_dac_quyen.png",
+        "137_bo_truyen_tu_tin_dac_quyen.png"
       ],
-      [],
-      []
+      [
+        "155_may_ban_dien_tu.png",
+        "188_huy_hieu_nha_du_hanh.png",
+        "197_huy_hieu_danh_lan.png"
+      ],
+      [
+        "188_huy_hieu_nha_du_hanh.png",
+        "190_huy_hieu_thuong_hoi_astropolis.png",
+        "197_huy_hieu_danh_lan.png"
+      ]
     ],
     "du_gear": [
       [
-        "120_canh_buom_tu_nang.png"
+        "188_huy_hieu_nha_du_hanh.png",
+        "197_huy_hieu_danh_lan.png",
+        "192_huy_hieu_nguoi_khong_lo_ti_hon.png"
       ],
       [
-        "158_giay_du_hanh_sao.png",
-        "120_canh_buom_tu_nang.png",
-        "125_chip_chan_cam_giac_dau.png"
+        "192_huy_hieu_nguoi_khong_lo_ti_hon.png",
+        "197_huy_hieu_danh_lan.png",
+        "193_huy_hieu_coi_mong_dan_xen.png"
       ],
       [
-        "131_dan_dam_xuyen_hanh_tinh.png"
+        "190_huy_hieu_thuong_hoi_astropolis.png",
+        "197_huy_hieu_danh_lan.png",
+        "193_huy_hieu_coi_mong_dan_xen.png"
       ],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
+      [
+        "188_huy_hieu_nha_du_hanh.png",
+        "197_huy_hieu_danh_lan.png",
+        "193_huy_hieu_coi_mong_dan_xen.png"
+      ],
+      [
+        "155_may_ban_dien_tu.png",
+        "190_huy_hieu_thuong_hoi_astropolis.png",
+        "188_huy_hieu_nha_du_hanh.png"
+      ],
+      [
+        "188_huy_hieu_nha_du_hanh.png",
+        "197_huy_hieu_danh_lan.png",
+        "193_huy_hieu_coi_mong_dan_xen.png"
+      ],
+      [
+        "155_may_ban_dien_tu.png",
+        "188_huy_hieu_nha_du_hanh.png",
+        "204_huy_hieu_tri_lieu.png"
+      ],
+      [
+        "188_huy_hieu_nha_du_hanh.png",
+        "197_huy_hieu_danh_lan.png",
+        "137_bo_truyen_tu_tin_dac_quyen.png"
+      ],
+      [
+        "135_bac_thay_vu_khi_dac_quyen.png",
+        "192_huy_hieu_nguoi_khong_lo_ti_hon.png",
+        "204_huy_hieu_tri_lieu.png"
+      ]
     ]
   },
   {
     "id": "team_2",
-    "group": "rank",
-    "board": 1,
-    "name": "Kim cương Astropolis",
+    "name": "Tuyệt đỉnh lọ chéo",
     "rank": 2,
-    "code": "##JAMu+R3DVIf61YldsMxTs8LnjfrcAc9Ky8x+hy+pMfA=##",
-    "counter": "2/7",
-    "note": "Chỉ chơi khi có ấn. Mẹo để lấy Aventurine dễ hơn là khu thường hãy cho sói và aventurine chung team (chỉ làm khi có chip sao chép lv3). Lên sớm 3 nhân vật 3 sao để kích hoạt hiệu ứng 100% xuất hiện nhân vật astropolis trong cửa hàng.",
+    "code": "TUYETDINH-LOCHEO-02",
+    "counter": "2/20",
     "tren_san": [
-      32,
-      21,
-      33,
-      59
+      56,
+      15,
+      38,
+      4
     ],
     "du_bi": [
-      48,
-      60,
-      31,
-      46,
-      null,
+      57,
+      36,
+      12,
+      24,
+      41,
       null,
       null,
       null,
@@ -14201,16 +12838,16 @@
     ],
     "tren_stars": [
       3,
-      3,
-      1,
-      1
+      2,
+      2,
+      2
     ],
     "du_stars": [
-      3,
-      3,
-      3,
-      3,
-      null,
+      2,
+      2,
+      2,
+      1,
+      2,
       null,
       null,
       null,
@@ -14230,30 +12867,22 @@
     ],
     "tren_gear": [
       [
-        "190_huy_hieu_thuong_hoi_astropolis.png",
-        "154_con_bao_hoa_luc.png",
-        "164_mat_na_chua_xuong_danh.png"
+        "193_huy_hieu_coi_mong_dan_xen.png",
+        "183_dong_co_chuyen_cuoi_nhat_dac_quyen.png",
+        "170_con_bao_hoa_luc_dac_quyen.png"
       ],
       [],
-      [
-        "132_dong_co_vinh_cuu.png"
-      ],
+      [],
       []
     ],
     "du_gear": [
       [],
-      [
-        "120_canh_buom_tu_nang.png",
-        "158_giay_du_hanh_sao.png",
-        "125_chip_chan_cam_giac_dau.png"
-      ],
-      [
-        "132_dong_co_vinh_cuu.png",
-        "120_canh_buom_tu_nang.png",
-        "158_giay_du_hanh_sao.png"
-      ],
       [],
       [],
+      [],
+      [
+        "193_huy_hieu_coi_mong_dan_xen.png"
+      ],
       [],
       [],
       [],
@@ -14262,323 +12891,31 @@
   },
   {
     "id": "team_3",
-    "group": "rank",
-    "board": 1,
-    "name": "Đại hơ nô hoặc Đại Herta",
+    "name": "vòng lặp vô tận",
     "rank": 3,
-    "code": "##sVk34xtjUztwC2917d3sqdbjzrF6bleBxAiCZQQsL+E=##",
-    "counter": "3/7",
-    "note": "Bài này nên có nhiều động cơ vĩnh cửu. Đồ được set cho the herta và acheron là đồ chuẩn không nên thay (có thể thay động cơ vĩnh cửu bằng cơn bão hỏa lực)",
+    "code": "VONGLAP-ACHERON-03",
+    "counter": "3/20",
     "tren_san": [
-      42,
       15,
       38,
-      16
-    ],
-    "du_bi": [
-      19,
-      47,
-      29,
-      51,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      3,
-      3,
-      1,
-      1
-    ],
-    "du_stars": [
-      1,
-      1,
-      1,
-      1,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [
-        "154_con_bao_hoa_luc.png",
-        "132_dong_co_vinh_cuu.png",
-        "167_dong_co_chuyen_cuoi_nhat.png"
-      ],
-      [
-        "154_con_bao_hoa_luc.png",
-        "132_dong_co_vinh_cuu.png",
-        "167_dong_co_chuyen_cuoi_nhat.png"
-      ],
-      [
-        "120_canh_buom_tu_nang.png"
-      ],
-      []
-    ],
-    "du_gear": [
-      [
-        "113_tinh_tu_truy_duoi.png"
-      ],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  },
-  {
-    "id": "team_4",
-    "group": "rank",
-    "board": 1,
-    "name": "Hoàn thành 15 nhiệm vụ chuỗi liên kết",
-    "rank": 4,
-    "code": "##vAmTgaoA89rSXiopJqusbhU2q3JJSwqdZOfj6ZjMuMs=##",
-    "counter": "4/7",
-    "note": "Cần 5 vàng 3 sao! (Team này phù hợp cho 2 liên kết 5 Vân thượng và 3 Ca sĩ hội chợ) sau đó Cần hào quang anh hùng \"Nhân vật chính định mệnh\" vào Rappa để tối ưu slot liên kết. Hãy đặt Danheng vào sau cùng để không bị DHPT chiếm slot",
-    "tren_san": [
-      3,
-      46,
-      10,
-      15
-    ],
-    "du_bi": [
-      23,
-      5,
-      49,
-      19,
-      48,
-      27,
-      59,
-      36,
-      24
-    ],
-    "tren_stars": [
-      3,
-      3,
-      3,
-      3
-    ],
-    "du_stars": [
-      3,
-      3,
-      3,
-      3,
-      3,
-      3,
-      3,
-      3,
-      3
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [
-        "195_huy_hieu_don_danh_theo_sau.png",
-        "190_huy_hieu_thuong_hoi_astropolis.png",
-        "199_huy_hieu_pha_vo.png"
-      ],
-      [
-        "197_huy_hieu_danh_lan.png",
-        "200_huy_hieu_trieu_hoi.png",
-        "204_huy_hieu_tri_lieu.png"
-      ],
-      [
-        "195_huy_hieu_don_danh_theo_sau.png",
-        "197_huy_hieu_danh_lan.png",
-        "193_huy_hieu_coi_mong_dan_xen.png"
-      ],
-      [
-        "185_huy_hieu_ham_doi_xianzhou.png",
-        "192_huy_hieu_nguoi_khong_lo_ti_hon.png",
-        "195_huy_hieu_don_danh_theo_sau.png"
-      ]
-    ],
-    "du_gear": [
-      [
-        "195_huy_hieu_don_danh_theo_sau.png",
-        "197_huy_hieu_danh_lan.png",
-        "204_huy_hieu_tri_lieu.png"
-      ],
-      [
-        "192_huy_hieu_nguoi_khong_lo_ti_hon.png",
-        "200_huy_hieu_trieu_hoi.png",
-        "204_huy_hieu_tri_lieu.png"
-      ],
-      [
-        "198_huy_hieu_lien_kich.png",
-        "189_huy_hieu_duong_ray_bac_khai_pha.png",
-        "204_huy_hieu_tri_lieu.png"
-      ],
-      [
-        "192_huy_hieu_nguoi_khong_lo_ti_hon.png",
-        "198_huy_hieu_lien_kich.png",
-        "199_huy_hieu_pha_vo.png"
-      ],
-      [
-        "192_huy_hieu_nguoi_khong_lo_ti_hon.png",
-        "200_huy_hieu_trieu_hoi.png",
-        "193_huy_hieu_coi_mong_dan_xen.png"
-      ],
-      [
-        "190_huy_hieu_thuong_hoi_astropolis.png",
-        "200_huy_hieu_trieu_hoi.png",
-        "198_huy_hieu_lien_kich.png"
-      ],
-      [
-        "197_huy_hieu_danh_lan.png",
-        "193_huy_hieu_coi_mong_dan_xen.png",
-        "199_huy_hieu_pha_vo.png"
-      ],
-      [
-        "195_huy_hieu_don_danh_theo_sau.png",
-        "189_huy_hieu_duong_ray_bac_khai_pha.png",
-        "199_huy_hieu_pha_vo.png"
-      ],
-      [
-        "189_huy_hieu_duong_ray_bac_khai_pha.png",
-        "204_huy_hieu_tri_lieu.png",
-        "205_huy_hieu_bao_ve.png"
-      ]
-    ]
-  },
-  {
-    "id": "team_5",
-    "group": "rank",
-    "board": 1,
-    "name": "NUKEPHAINON",
-    "rank": 5,
-    "code": "##vb4dNJY7TEhw01I+PJsjCfKO2SsWN8QmnpArCdvhggM=##",
-    "counter": "5/7",
-    "note": "BẮT BUỘC PHẢI CHỌN ĐÚNG HÀO QUANG ANH HÙNG. PHAINON SAU KHI NUỐT ĐỦ 5 LẦN CHÍNH BẢN THÂN ĐÃ ĐẠT GIỚI HẠN SÁT THƯƠNG.",
-    "tren_san": [
-      19,
-      18,
-      46,
-      7
+      26,
+      4
     ],
     "du_bi": [
       16,
-      31,
-      28,
-      53,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      3,
-      3,
-      3,
-      4
-    ],
-    "du_stars": [
-      1,
-      1,
-      1,
-      1,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [
-        "132_dong_co_vinh_cuu.png"
-      ],
-      [],
-      [
-        "195_huy_hieu_don_danh_theo_sau.png"
-      ]
-    ],
-    "du_gear": [
-      [
-        "113_tinh_tu_truy_duoi.png"
-      ],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  },
-  {
-    "id": "team_6",
-    "group": "rank",
-    "board": 1,
-    "name": "Thầy ân và dàn Harem mạnh nhất CTTT (A8-33550336)",
-    "rank": 6,
-    "code": "##eTHorNoTXBMUc6PhzweEpnBTve1OicsT8/pJA3bsrQ4=##",
-    "counter": "6/7",
-    "note": "Loop vô tận. Ưu tiên anaxa 3",
-    "tren_san": [
-      56,
-      38,
-      4,
-      15
-    ],
-    "du_bi": [
-      57,
-      36,
-      41,
-      12,
-      24,
+      19,
+      5,
+      8,
+      29,
       null,
       null,
       null,
       null
     ],
     "tren_stars": [
-      3,
       2,
       2,
+      1,
       2
     ],
     "du_stars": [
@@ -14606,28 +12943,22 @@
     ],
     "tren_gear": [
       [
-        "193_huy_hieu_coi_mong_dan_xen.png",
-        "154_con_bao_hoa_luc.png",
-        "156_buoc_nhay_xoan_oc_nguoc.png"
-      ],
-      [
-        "132_dong_co_vinh_cuu.png"
-      ],
-      [
-        "154_con_bao_hoa_luc.png",
-        "167_dong_co_chuyen_cuoi_nhat.png",
-        "132_dong_co_vinh_cuu.png"
-      ],
-      [
-        "154_con_bao_hoa_luc.png",
         "132_dong_co_vinh_cuu.png",
+        "154_con_bao_hoa_luc.png",
+        "167_dong_co_chuyen_cuoi_nhat.png"
+      ],
+      [],
+      [
+        "152_dong_co_vinh_cuu_dac_quyen.png"
+      ],
+      [
+        "132_dong_co_vinh_cuu.png",
+        "154_con_bao_hoa_luc.png",
         "167_dong_co_chuyen_cuoi_nhat.png"
       ]
     ],
     "du_gear": [
-      [
-        "155_may_ban_dien_tu.png"
-      ],
+      [],
       [],
       [],
       [],
@@ -14637,749 +12968,320 @@
       [],
       []
     ]
+  },
+  {
+    "id": "team_4",
+    "name": "Chú mày tìm thấy kính lão rồi!",
+    "rank": 4,
+    "code": "CHUMAY-TIMTHAYKINHLAO-04",
+    "counter": "4/20",
+    "tren_san": [
+      47,
+      39,
+      20,
+      3
+    ],
+    "du_bi": [
+      52,
+      41,
+      36,
+      34,
+      19,
+      null,
+      null,
+      null,
+      null
+    ],
+    "tren_stars": [
+      3,
+      2,
+      2,
+      2
+    ],
+    "du_stars": [
+      2,
+      2,
+      2,
+      2,
+      1,
+      null,
+      null,
+      null,
+      null
+    ],
+    "equip_basic": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "equip_advanced": [
+      null,
+      null,
+      null
+    ],
+    "tren_gear": [
+      [
+        "198_huy_hieu_lien_kich.png",
+        "154_con_bao_hoa_luc.png",
+        "167_dong_co_chuyen_cuoi_nhat.png"
+      ],
+      [],
+      [],
+      []
+    ],
+    "du_gear": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  {
+    "id": "team_5",
+    "name": "Đội hình trống 5",
+    "rank": 5,
+    "code": "",
+    "counter": "5/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_6",
+    "name": "Đội hình trống 6",
+    "rank": 6,
+    "code": "",
+    "counter": "6/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
   },
   {
     "id": "team_7",
-    "group": "rank",
-    "board": 1,
-    "name": "Acheron Loop with her Harem",
-    "rank": 7,
-    "code": "##35d3q8XpeiFshcsSrLUwtE57WnlaWKVy7LV7zAZwXTg=##",
-    "counter": "7/7",
-    "note": "",
-    "tren_san": [
-      15,
-      42,
-      4,
-      38
-    ],
-    "du_bi": [
-      48,
-      19,
-      16,
-      5,
-      55,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      2,
-      1,
-      2,
-      1
-    ],
-    "du_stars": [
-      1,
-      1,
-      1,
-      1,
-      1,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [
-        "154_con_bao_hoa_luc.png",
-        "132_dong_co_vinh_cuu.png",
-        "167_dong_co_chuyen_cuoi_nhat.png"
-      ],
-      [
-        "132_dong_co_vinh_cuu.png",
-        "168_nhiet_luong_tuyet_doi.png"
-      ],
-      [
-        "132_dong_co_vinh_cuu.png",
-        "154_con_bao_hoa_luc.png",
-        "167_dong_co_chuyen_cuoi_nhat.png"
-      ],
-      [
-        "132_dong_co_vinh_cuu.png"
-      ]
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  },
-  {
-    "id": "def_1",
-    "group": "def",
-    "board": 2,
-    "name": "Def Feixiao - DoT",
-    "rank": 1,
-    "code": "",
-    "counter": "Def 1/9",
-    "note": "",
-    "tren_san": [
-      26,
-      null,
-      50,
-      null
-    ],
-    "du_bi": [
-      51,
-      44,
-      54,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      null,
-      null,
-      null,
-      null
-    ],
-    "du_stars": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  },
-  {
-    "id": "def_2",
-    "group": "def",
-    "board": 2,
-    "name": "Def Jing Yuan",
-    "rank": 2,
-    "code": "",
-    "counter": "Def 2/9",
-    "note": "",
-    "tren_san": [
-      49,
-      41,
-      38,
-      null
-    ],
-    "du_bi": [
-      36,
-      58,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      null,
-      null,
-      null,
-      null
-    ],
-    "du_stars": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  },
-  {
-    "id": "def_3",
-    "group": "def",
-    "board": 2,
-    "name": "Def Evanescia",
-    "rank": 3,
-    "code": "",
-    "counter": "Def 3/9",
-    "note": "",
-    "tren_san": [
-      45,
-      41,
-      38,
-      46
-    ],
-    "du_bi": [
-      58,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      null,
-      null,
-      null,
-      null
-    ],
-    "du_stars": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  },
-  {
-    "id": "def_4",
-    "group": "def",
-    "board": 2,
-    "name": "Def Anaxa - 4 Liên Kích",
-    "rank": 4,
-    "code": "",
-    "counter": "Def 4/9",
-    "note": "",
-    "tren_san": [
-      56,
-      38,
-      null,
-      null
-    ],
-    "du_bi": [
-      57,
-      41,
-      36,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      null,
-      null,
-      null,
-      null
-    ],
-    "du_stars": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  },
-  {
-    "id": "def_5",
-    "group": "def",
-    "board": 2,
-    "name": "Def Yunli - Phản Kích",
-    "rank": 5,
-    "code": "",
-    "counter": "Def 5/9",
-    "note": "",
-    "tren_san": [
-      37,
-      null,
-      null,
-      null
-    ],
-    "du_bi": [
-      43,
-      51,
-      47,
-      52,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      null,
-      null,
-      null,
-      null
-    ],
-    "du_stars": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  },
-  {
-    "id": "def_6",
-    "group": "def",
-    "board": 2,
-    "name": "Def DoT (Jiaoqiu)",
-    "rank": 6,
-    "code": "",
-    "counter": "Def 6/9",
-    "note": "",
-    "tren_san": [
-      50,
-      25,
-      null,
-      null
-    ],
-    "du_bi": [
-      35,
-      44,
-      54,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      null,
-      null,
-      null,
-      null
-    ],
-    "du_stars": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
-  },
-  {
-    "id": "def_7",
-    "group": "def",
-    "board": 2,
-    "name": "Def Sói Bạc LV.999 - Vui Vẻ",
+    "name": "Đội hình trống 7",
     "rank": 7,
     "code": "",
-    "counter": "Def 7/9",
-    "note": "",
-    "tren_san": [
-      32,
-      59,
-      38,
-      null
-    ],
-    "du_bi": [
-      60,
-      34,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      null,
-      null,
-      null,
-      null
-    ],
-    "du_stars": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
+    "counter": "7/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
   },
   {
-    "id": "def_8",
-    "group": "def",
-    "board": 2,
-    "name": "Def Anaxa - Cipher",
+    "id": "team_8",
+    "name": "Đội hình trống 8",
     "rank": 8,
     "code": "",
-    "counter": "Def 8/9",
-    "note": "",
-    "tren_san": [
-      56,
-      41,
-      38,
-      null
-    ],
-    "du_bi": [
-      29,
-      58,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      null,
-      null,
-      null,
-      null
-    ],
-    "du_stars": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
+    "counter": "8/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
   },
   {
-    "id": "def_9",
-    "group": "def",
-    "board": 2,
-    "name": "Def Anaxa - Hysilens",
+    "id": "team_9",
+    "name": "Đội hình trống 9",
     "rank": 9,
     "code": "",
-    "counter": "Def 9/9",
-    "note": "",
-    "tren_san": [
-      56,
-      41,
-      38,
-      null
-    ],
-    "du_bi": [
-      44,
-      58,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "tren_stars": [
-      null,
-      null,
-      null,
-      null
-    ],
-    "du_stars": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_basic": [
-      null,
-      null,
-      null,
-      null,
-      null
-    ],
-    "equip_advanced": [
-      null,
-      null,
-      null
-    ],
-    "tren_gear": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "du_gear": [
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
-    ]
+    "counter": "9/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_10",
+    "name": "Đội hình trống 10",
+    "rank": 10,
+    "code": "",
+    "counter": "10/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_11",
+    "name": "Đội hình trống 11",
+    "rank": 11,
+    "code": "",
+    "counter": "11/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_12",
+    "name": "Đội hình trống 12",
+    "rank": 12,
+    "code": "",
+    "counter": "12/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_13",
+    "name": "Đội hình trống 13",
+    "rank": 13,
+    "code": "",
+    "counter": "13/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_14",
+    "name": "Đội hình trống 14",
+    "rank": 14,
+    "code": "",
+    "counter": "14/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_15",
+    "name": "Đội hình trống 15",
+    "rank": 15,
+    "code": "",
+    "counter": "15/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_16",
+    "name": "Đội hình trống 16",
+    "rank": 16,
+    "code": "",
+    "counter": "16/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_17",
+    "name": "Đội hình trống 17",
+    "rank": 17,
+    "code": "",
+    "counter": "17/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_18",
+    "name": "Đội hình trống 18",
+    "rank": 18,
+    "code": "",
+    "counter": "18/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_19",
+    "name": "Đội hình trống 19",
+    "rank": 19,
+    "code": "",
+    "counter": "19/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
+  },
+  {
+    "id": "team_20",
+    "name": "Đội hình trống 20",
+    "rank": 20,
+    "code": "",
+    "counter": "20/20",
+    "tren_san": [null, null, null, null],
+    "du_bi": [null, null, null, null, null, null, null, null, null],
+    "tren_stars": [null, null, null, null],
+    "du_stars": [null, null, null, null, null, null, null, null, null],
+    "equip_basic": [null, null, null, null, null],
+    "equip_advanced": [null, null, null],
+    "tren_gear": [[], [], [], []],
+    "du_gear": [[], [], [], [], [], [], [], [], []]
   }
 ];
 
@@ -15431,86 +13333,39 @@
       }
     }
 
-    const teamBoardCollapsed = { rank: true, def: true };
-
-    function renderTeamBoard(container, key, title, headerClass, teamsList, emptyText) {
-      const group = document.createElement('div');
-      group.className = 'team-board-group' + (teamBoardCollapsed[key] ? ' collapsed' : '');
-
-      const header = document.createElement('button');
-      header.type = 'button';
-      header.className = 'team-board-header ' + headerClass;
-      header.setAttribute('aria-expanded', String(!teamBoardCollapsed[key]));
-      header.innerHTML = `
-        <span class="team-board-header-left">
-          <span>${title}</span>
-          <span class="team-board-count">${teamsList.length}</span>
-        </span>
-        <span class="team-board-chevron">${teamBoardCollapsed[key] ? "＋ Mở" : "－ Thu"}</span>
-      `;
-      header.onclick = () => {
-        teamBoardCollapsed[key] = !teamBoardCollapsed[key];
-        group.classList.toggle('collapsed', teamBoardCollapsed[key]);
-        header.setAttribute('aria-expanded', String(!teamBoardCollapsed[key]));
-        const chev = header.querySelector('.team-board-chevron');
-        if (chev) chev.textContent = teamBoardCollapsed[key] ? '＋ Mở' : '－ Thu';
-      };
-
-      const body = document.createElement('div');
-      body.className = 'team-board-body';
-
-      if (teamsList.length === 0) {
-        const empty = document.createElement('div');
-        empty.className = 'team-board-empty';
-        empty.textContent = emptyText;
-        body.appendChild(empty);
-      } else {
-        teamsList.forEach(team => {
-          const item = document.createElement('div');
-          item.className = 'team-list-item';
-          const rankVal = (team.rank !== undefined && team.rank !== null && team.rank !== '') ? Number(team.rank) : null;
-          const rankDisplay = rankVal ? `#${rankVal}` : '';
-          const rankClass = rankVal === 1 ? 'rank-1' : rankVal === 2 ? 'rank-2' : rankVal === 3 ? 'rank-3' : 'rank-other';
-          const rankBadgeHtml = rankDisplay ? `<span class="team-rank-badge ${rankClass}">${rankDisplay}</span>` : '';
-
-          const codeDisplay = (team.code || team.team_code) ? ` · Mã: <span style="color:var(--accent-cyan);font-weight:600;">${team.code || team.team_code}</span>` : '';
-          item.innerHTML = `
-            <div style="display:flex;align-items:center;gap:10px;">
-              ${rankBadgeHtml}
-              <div>
-                <div class="team-list-item-name">${team.name || 'Đội hình chưa đặt tên'}</div>
-                <div class="team-list-item-meta">Trên Sân: ${team.tren_san.filter(Boolean).length}/${team.tren_san.length} · Dự Bị: ${team.du_bi.filter(Boolean).length}/${team.du_bi.length}${codeDisplay}</div>
-              </div>
-            </div>
-            <span class="team-list-arrow">›</span>
-          `;
-          item.onclick = () => openTeamModal(team.id);
-          body.appendChild(item);
-        });
-      }
-
-      group.appendChild(header);
-      group.appendChild(body);
-      container.appendChild(group);
-    }
-
     function renderTeamList() {
       const container = document.getElementById('teamListScroll');
       container.innerHTML = '';
-
-      const sortFn = (a, b) => {
+      
+      // Sắp xếp các đội theo rank (Top 1, Top 2...) nếu có; chưa có rank thì xếp cuối
+      const sortedTeams = [...TEAMS].sort((a, b) => {
         const rA = (a.rank !== undefined && a.rank !== null && a.rank !== '') ? Number(a.rank) : 9999;
         const rB = (b.rank !== undefined && b.rank !== null && b.rank !== '') ? Number(b.rank) : 9999;
         return rA - rB;
-      };
+      });
 
-      // Tất cả team hiện tại mặc định thuộc Bảng 1 (leo rank).
-      // Để thêm team vào Bảng 2 (def đầu game), đặt: group: 'def' (hoặc board: 2)
-      const rankTeams = TEAMS.filter(t => t.group !== 'def' && Number(t.board) !== 2).sort(sortFn);
-      const defTeams = TEAMS.filter(t => t.group === 'def' || Number(t.board) === 2).sort(sortFn);
+      sortedTeams.forEach(team => {
+        const item = document.createElement('div');
+        item.className = 'team-list-item';
+        const rankVal = (team.rank !== undefined && team.rank !== null && team.rank !== '') ? Number(team.rank) : null;
+        const rankDisplay = rankVal ? `TOP ${rankVal}` : '';
+        const rankClass = rankVal === 1 ? 'rank-1' : rankVal === 2 ? 'rank-2' : rankVal === 3 ? 'rank-3' : 'rank-other';
+        const rankBadgeHtml = rankDisplay ? `<span class="team-rank-badge ${rankClass}">${rankDisplay}</span>` : '';
 
-      renderTeamBoard(container, 'rank', '🏆 Team hoàn chỉnh leo rank', 'board-rank', rankTeams, 'Chưa có đội hình leo rank.');
-      renderTeamBoard(container, 'def', '🛡️ Team def đầu game', 'board-def', defTeams, 'Chưa có team def đầu game — sẽ cập nhật sau.');
+        const codeDisplay = (team.code || team.team_code) ? ` · Mã: <span style="color:var(--accent-cyan);font-weight:600;">${team.code || team.team_code}</span>` : '';
+        item.innerHTML = `
+          <div style="display:flex;align-items:center;gap:10px;">
+            ${rankBadgeHtml}
+            <div>
+              <div class="team-list-item-name">${team.name || 'Đội hình chưa đặt tên'}</div>
+              <div class="team-list-item-meta">Trên Sân: ${team.tren_san.filter(Boolean).length}/${team.tren_san.length} · Dự Bị: ${team.du_bi.filter(Boolean).length}/${team.du_bi.length}${codeDisplay}</div>
+            </div>
+          </div>
+          <span class="team-list-arrow">›</span>
+        `;
+        item.onclick = () => openTeamModal(team.id);
+        container.appendChild(item);
+      });
     }
 
     // ===== TEAM MODAL =====
@@ -15518,9 +13373,9 @@
       const team = TEAMS.find(t => t.id === teamId);
       if (!team) return;
 
-      const rankBadge = (team.rank !== undefined && team.rank !== null && team.rank !== '') ? `[#${team.rank}] ` : '';
+      const rankBadge = (team.rank !== undefined && team.rank !== null && team.rank !== '') ? `[TOP ${team.rank}] ` : '';
       document.getElementById('teamModalTitle').textContent = rankBadge + (team.name || 'Đội hình');
-      document.getElementById('teamModalCounter').textContent = team.counter || (team.rank ? `Thứ tự ${team.rank}` : '');
+      document.getElementById('teamModalCounter').textContent = team.counter || (team.rank ? `Top ${team.rank}` : '');
 
       const body = document.getElementById('teamModalBody');
       body.innerHTML = '';
@@ -15576,68 +13431,20 @@
         }
       });
 
-      // Lọc đúng các liên kết THỰC SỰ KÍCH HOẠT dựa theo mốc tối thiểu trong LINKS
-      const getLinkMilestones = (normName) => {
-        const found = (typeof LINKS !== 'undefined' ? LINKS : []).find(l => normalizeLinkName(l.name) === normName);
-        if (found && found.milestones && String(found.milestones).trim()) {
-          const nums = String(found.milestones).split('/').map(x => parseInt(x.trim(), 10)).filter(n => !isNaN(n) && n > 0);
-          if (nums.length > 0) return nums;
-        }
-        return [1];
-      };
-
       const bondEntries = Object.entries(bondCounts).sort((a, b) => b[1] - a[1]);
-      const activeBonds = [];
-      const inactiveBonds = [];
-      bondEntries.forEach(([bondName, count]) => {
-        const ms = getLinkMilestones(bondName);
-        const minReq = ms[0];
-        const activeTier = [...ms].reverse().find(m => count >= m) || null;
-        if (count >= minReq) {
-          activeBonds.push({ bondName, count, activeTier, minReq });
-        } else {
-          inactiveBonds.push({ bondName, count, minReq });
-        }
-      });
-
-      if (activeBonds.length > 0 || inactiveBonds.length > 0) {
+      if (bondEntries.length > 0) {
         const synergySection = document.createElement('div');
         synergySection.className = 'team-synergy-section';
-        synergySection.innerHTML = `<div class="team-zone-label" style="margin-bottom:8px;">✨ Liên Kết Kích Hoạt (${activeBonds.length})</div>`;
-
-        if (activeBonds.length > 0) {
-          const synergyBanner = document.createElement('div');
-          synergyBanner.className = 'board-synergy-banner';
-          activeBonds.forEach(({ bondName, count, activeTier }) => {
-            const item = document.createElement('div');
-            item.className = 'synergy-item';
-            item.innerHTML = `<span class="synergy-diamond"><span class="synergy-diamond-inner">${count}</span></span><span>${bondName}<span class="synergy-tier-req">${activeTier ? ` (${activeTier})` : ''}</span></span>`;
-            synergyBanner.appendChild(item);
-          });
-          synergySection.appendChild(synergyBanner);
-        } else {
-          const noneEl = document.createElement('div');
-          noneEl.className = 'team-board-empty';
-          noneEl.textContent = 'Chưa có liên kết nào đạt mốc kích hoạt.';
-          synergySection.appendChild(noneEl);
-        }
-
-        if (inactiveBonds.length > 0) {
-          const details = document.createElement('details');
-          details.className = 'synergy-inactive-details';
-          details.innerHTML = `<summary>Chưa đủ mốc kích hoạt (${inactiveBonds.length})</summary>`;
-          const inBanner = document.createElement('div');
-          inBanner.className = 'board-synergy-banner inactive';
-          inactiveBonds.forEach(({ bondName, count, minReq }) => {
-            const item = document.createElement('div');
-            item.className = 'synergy-item inactive';
-            item.innerHTML = `<span class="synergy-diamond"><span class="synergy-diamond-inner">${count}</span></span><span>${bondName}<span class="synergy-tier-req">(${count}/${minReq})</span></span>`;
-            inBanner.appendChild(item);
-          });
-          details.appendChild(inBanner);
-          synergySection.appendChild(details);
-        }
-
+        synergySection.innerHTML = `<div class="team-zone-label" style="margin-bottom:8px;">✨ Liên Kết Kích Hoạt (${bondEntries.length})</div>`;
+        const synergyBanner = document.createElement('div');
+        synergyBanner.className = 'board-synergy-banner';
+        bondEntries.forEach(([bondName, count]) => {
+          const item = document.createElement('div');
+          item.className = 'synergy-item';
+          item.innerHTML = `<span class="synergy-diamond"><span class="synergy-diamond-inner">${count}</span></span><span>${bondName}</span>`;
+          synergyBanner.appendChild(item);
+        });
+        synergySection.appendChild(synergyBanner);
         body.appendChild(synergySection);
       }
 
@@ -15671,26 +13478,6 @@
       equipSection.appendChild(buildEquipBlock('Ưu Tiên Trang Bị Cơ Bản', team.equip_basic, '#64b4ff'));
       equipSection.appendChild(buildEquipBlock('Ưu Tiên Trang Bị Tiến Cấp', team.equip_advanced, '#a29bfe'));
       body.appendChild(equipSection);
-
-      // --- Ghi chú đội hình ---
-      const noteSection = document.createElement('div');
-      noteSection.innerHTML = `<div class="team-zone-label">📝 Ghi Chú</div>`;
-      const noteBox = document.createElement('div');
-      noteBox.className = 'team-note-box';
-      const noteContent = team.note || team.ghi_chu || '';
-      if (noteContent) {
-        const p = document.createElement('div');
-        p.className = 'team-note-text';
-        p.textContent = noteContent;
-        noteBox.appendChild(p);
-      } else {
-        const p = document.createElement('div');
-        p.className = 'team-note-placeholder';
-        p.textContent = 'Chưa có ghi chú — sẽ cập nhật sau.';
-        noteBox.appendChild(p);
-      }
-      noteSection.appendChild(noteBox);
-      body.appendChild(noteSection);
 
       document.getElementById('teamModalBackdrop').classList.add('open');
     }
@@ -15808,13 +13595,6 @@
 
     // ===== PAGE TAB SWITCHING =====
     function switchPageTab(tab) {
-      document.body.setAttribute('data-active-tab', tab);
-      setTimeout(() => {
-        const activeBtn = document.querySelector('.page-tab-btn.active');
-        if (activeBtn && typeof activeBtn.scrollIntoView === 'function') {
-          activeBtn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
-        }
-      }, 40);
       document.querySelectorAll('.page-tab-btn').forEach(b => b.classList.remove('active'));
       document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
       const section = document.getElementById('section-' + tab);
@@ -16084,627 +13864,6 @@
           e.preventDefault();
           e.target.click();
         }
-      });
-    })();
-  </script>
-
-
-  <!-- Phụ Tố Detail Modal -->
-  <div class="modal-backdrop" id="phuToModalBackdrop" role="dialog" aria-modal="true" aria-label="Chi tiết phụ tố" onclick="handleBackdropClick(event, 'phuToModalBackdrop')">
-    <div class="modal-box" style="max-width: 520px;">
-      <div class="modal-header">
-        <div class="modal-header-profile">
-          <img id="ptModalImg" src="" alt="" style="width:64px;height:64px;border-radius:10px;object-fit:cover;border:1px solid rgba(255,255,255,0.2);">
-          <div class="modal-char-info">
-            <div class="modal-char-name" id="ptModalName">Tên Phụ Tố</div>
-            <div class="modal-badges" style="margin-top:4px;display:flex;gap:6px;flex-wrap:wrap;">
-              <span class="badge" id="ptModalMeta" style="background:rgba(255,107,107,0.18);border:1px solid rgba(255,107,107,0.45);color:#ffd5d5;">#01 · H1C1</span>
-              <span class="badge" id="ptModalTierBadge" style="background:rgba(255,255,255,0.1);color:#fff;">Chưa xếp</span>
-            </div>
-          </div>
-        </div>
-        <button type="button" class="btn-close-modal" onclick="closePhuToModal()" title="Đóng" aria-label="Đóng">✕</button>
-      </div>
-      <div class="modal-body">
-        <p id="ptModalDesc" style="font-size:14.5px;line-height:1.65;color:#eef2fb;margin:0;"></p>
-        <div class="pt-modal-picker">
-          <div class="pt-modal-picker-label">Xếp nhanh vào Tier:</div>
-          <button type="button" class="pt-pick-btn pt-pick-SSS" onclick="setPhuToTierFromModal('SSS')">SSS</button>
-          <button type="button" class="pt-pick-btn pt-pick-S" onclick="setPhuToTierFromModal('S')">S</button>
-          <button type="button" class="pt-pick-btn pt-pick-A" onclick="setPhuToTierFromModal('A')">A</button>
-          <button type="button" class="pt-pick-btn pt-pick-B" onclick="setPhuToTierFromModal('B')">B</button>
-          <button type="button" class="pt-pick-btn pt-pick-C" onclick="setPhuToTierFromModal('C')">C</button>
-          <button type="button" class="pt-pick-btn pt-pick-pool" onclick="setPhuToTierFromModal('pool')">Kho</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script id="phu-to-script">
-    // ===== TIERLIST PHỤ TỐ (52 items + interactive ranker) =====
-    const PHU_TO_DATA = [{"stt":1,"vi_tri":"H1C1","ten":"Cường Hóa Thủ Lĩnh","noi_dung":"Thủ Lĩnh Phe Địch được Cường Hóa, Tốc Độ tăng 60%, Giới Hạn HP tăng 30%.","icon":"assets/phu_to/01_Cuong_Hoa_Thu_Linh.png"},{"stt":2,"vi_tri":"H1C2","ten":"Cường Hóa Tùy Tùng","noi_dung":"Kẻ địch Thường và Tinh Anh được cường hóa, Tốc Độ tăng 30%, Giới Hạn HP tăng 20%.","icon":"assets/phu_to/02_Cuong_Hoa_Tuy_Tung.png"},{"stt":3,"vi_tri":"H1C3","ten":"Cường Hóa Vị Diện 1","noi_dung":"Kẻ địch trong Vị Diện 1 được cường hóa, Tốc Độ tăng 20%, Giới Hạn HP tăng 20%.","icon":"assets/phu_to/03_Cuong_Hoa_Vi_Dien_1.png"},{"stt":4,"vi_tri":"H1C4","ten":"Cường Hóa Vị Diện 2","noi_dung":"Kẻ địch trong Vị Diện 2 được cường hóa, Tốc Độ tăng 40%, Giới Hạn HP tăng 25%.","icon":"assets/phu_to/04_Cuong_Hoa_Vi_Dien_2.png"},{"stt":5,"vi_tri":"H1C5","ten":"Cường Hóa Vị Diện 3","noi_dung":"Kẻ địch trong Vị Diện 3 được cường hóa, Tốc Độ tăng 60%, Giới Hạn HP tăng 30%.","icon":"assets/phu_to/05_Cuong_Hoa_Vi_Dien_3.png"},{"stt":6,"vi_tri":"H1C6","ten":"Xâm Thực - Cường Hóa Tùy Tùng","noi_dung":"Kẻ địch Thường và Tinh Anh có xác suất bị Thảm Án xâm thực. Kẻ địch Thường và Tinh Anh được cường hóa, Tốc Độ tăng 60%, Giới Hạn HP tăng 30%.","icon":"assets/phu_to/06_Xam_Thuc_Cuong_Hoa_Tuy_Tung.png"},{"stt":7,"vi_tri":"H1C7","ten":"Xâm Thực - Cường Hóa Vị Diện 1","noi_dung":"Kẻ địch trong Vị Diện 1 có xác suất bị Thảm Án xâm thực. Kẻ địch trong Vị Diện 1 được cường hóa, Tốc Độ tăng 20%, Giới Hạn HP tăng 20%.","icon":"assets/phu_to/07_Xam_Thuc_Cuong_Hoa_Vi_Dien_1.png"},{"stt":8,"vi_tri":"H2C1","ten":"Xâm Thực - Cường Hóa Vị Diện 2","noi_dung":"Kẻ địch trong Vị Diện 2 có xác suất bị Thảm Án xâm thực. Kẻ địch trong Vị Diện 2 được cường hóa, Tốc Độ tăng 40%, Giới Hạn HP tăng 25%.","icon":"assets/phu_to/08_Xam_Thuc_Cuong_Hoa_Vi_Dien_2.png"},{"stt":9,"vi_tri":"H2C2","ten":"Xâm Thực - Cường Hóa Vị Diện 3","noi_dung":"Kẻ địch trong Vị Diện 3 có xác suất bị Thảm Án xâm thực. Kẻ địch trong Vị Diện 3 được cường hóa, Tốc Độ tăng 60%, Giới Hạn HP tăng 30%.","icon":"assets/phu_to/09_Xam_Thuc_Cuong_Hoa_Vi_Dien_3.png"},{"stt":10,"vi_tri":"H2C3","ten":"Bước Chân Nặng Nề","noi_dung":"Sau khi kẻ địch tấn công thành viên phe ta, khiến thành viên phe ta bị tấn công bị Hoãn Hành Động 8%.","icon":"assets/phu_to/10_Buoc_Chan_Nang_Ne.png"},{"stt":11,"vi_tri":"H2C4","ten":"Đòn Đánh Thêm","noi_dung":"Với mỗi ô trang bị trống, thành viên phe ta sau khi bị phe địch tấn công, sẽ chịu thêm Sát Thương Chuẩn bằng 8% Sát Thương từ đòn tấn công này.","icon":"assets/phu_to/11_Don_Danh_Them.png"},{"stt":12,"vi_tri":"H2C5","ten":"Một Hồi Dũng Mãnh","noi_dung":"Sau khi kẻ địch hành động lần đầu, Ưu Tiên Hành Động 100%.","icon":"assets/phu_to/12_Mot_Hoi_Dung_Manh.png"},{"stt":13,"vi_tri":"H2C6","ten":"Bắt Nạt Kẻ Yếu","noi_dung":"Sát thương kẻ địch gây ra cho thành viên 1 sao phe ta tăng 20%.","icon":"assets/phu_to/13_Bat_Nat_Ke_Yeu.png"},{"stt":14,"vi_tri":"H2C7","ten":"Tê Liệt Tiền Tuyến","noi_dung":"Khi vào chiến đấu, khi phe ta Trên Sân gây sát thương, chỉ có thể gây 1 điểm sát thương, sau khi thi triển 1 lần tấn công sẽ giải trừ.","icon":"assets/phu_to/14_Te_Liet_Tien_Tuyen.png"},{"stt":15,"vi_tri":"H3C1","ten":"Tê Liệt Hậu Phương","noi_dung":"Khi vào chiến đấu, khi Dự Bị phe ta gây sát thương, chỉ có thể gây 1 điểm sát thương, sau khi thi triển 1 lần tấn công sẽ giải trừ.","icon":"assets/phu_to/15_Te_Liet_Hau_Phuong.png"},{"stt":16,"vi_tri":"H3C2","ten":"Yếu Ớt Bất Lực","noi_dung":"Nhân vật và Linh Hồn Ký Ức của nhân vật đó không trang bị đủ 3 món sẽ gây ra sát thương bằng 80% sát thương gốc.","icon":"assets/phu_to/16_Yeu_Ot_Bat_Luc.png"},{"stt":17,"vi_tri":"H3C3","ten":"Quyết Chiến Cận Kề","noi_dung":"Thời gian đếm ngược của Điểm Mốc Thủ Lĩnh giảm 30, nhưng thời gian đếm ngược của Điểm Mốc Gặp Gỡ tăng 20.","icon":"assets/phu_to/17_Quyet_Chien_Can_Ke.png"},{"stt":18,"vi_tri":"H3C4","ten":"Chiến Đấu Sảng Khoái","noi_dung":"Thời gian đếm ngược của Điểm Mốc Chiến Đấu giảm 30, nhưng thời gian đếm ngược của Điểm Mốc Thủ Lĩnh tăng 20.","icon":"assets/phu_to/18_Chien_Dau_Sang_Khoai.png"},{"stt":19,"vi_tri":"H3C5","ten":"Ngủ Đông Băng Giá","noi_dung":"Khi tiểu đội phe ta chịu tấn công chí tử, nếu chưa rơi vào trạng thái không thể chiến đấu, sẽ rơi vào trạng thái Đóng Băng, duy trì 2 hiệp.","icon":"assets/phu_to/19_Ngu_Dong_Bang_Gia.png"},{"stt":20,"vi_tri":"H3C6","ten":"Tấm Gương Khích Lệ","noi_dung":"Sát thương gây ra bởi thành viên có thống kê sát thương hạng 1 sẽ bằng 75% sát thương gốc, sát thương do thành viên khác gây ra bằng 115% sát thương gốc.","icon":"assets/phu_to/20_Tam_Guong_Khich_Le.png"},{"stt":21,"vi_tri":"H3C7","ten":"Kim Bài Miễn Tử","noi_dung":"Trong thời gian kẻ địch bị tấn công, nếu Phần Trăm HP thấp hơn 1%, HP hiện tại sẽ trở thành 10% Giới Hạn HP, và trong lần tấn công này sẽ không giảm xuống dưới mức đó, mỗi kẻ địch chỉ có thể kích hoạt 1 lần hiệu ứng này.","icon":"assets/phu_to/21_Kim_Bai_Mien_Tu.png"},{"stt":22,"vi_tri":"H4C1","ten":"Tức Nước Vỡ Bờ","noi_dung":"Kẻ địch sau khi bị tấn công 7 lần, Ưu Tiên Hành Động 100%.","icon":"assets/phu_to/22_Tuc_Nuoc_Vo_Bo.png"},{"stt":23,"vi_tri":"H4C2","ten":"Phòng Vệ Chính Đáng","noi_dung":"Khi kẻ địch chịu tấn công từ phe ta Trên Sân, sẽ gây cho mục tiêu thi triển tấn công của phe ta Sát Thương bằng 100% tấn công, sát thương này không thể tiêu diệt mục tiêu phe ta.","icon":"assets/phu_to/23_Phong_Ve_Chinh_Dang.png"},{"stt":24,"vi_tri":"H4C3","ten":"Năng Lượng Thoát Ra","noi_dung":"Sau khi kẻ địch bị tấn công, sẽ khiến Năng Lượng của người tấn công giảm 4 điểm, nếu Năng Lượng đã đạt giới hạn thì sẽ không giảm.","icon":"assets/phu_to/24_Nang_Luong_Thoat_Ra.png"},{"stt":25,"vi_tri":"H4C4","ten":"Ca Bệnh Nan Giải","noi_dung":"Sau khi phe ta Trên Sân bị tấn công, sức mạnh trị liệu và sức mạnh Khiên giảm 50%, duy trì 1 hiệp.","icon":"assets/phu_to/25_Ca_Benh_Nan_Giai.png"},{"stt":26,"vi_tri":"H4C5","ten":"Thanh Tẩy Thân Tâm","noi_dung":"Khi Phần Trăm HP của kẻ địch lần đầu thấp hơn 50%, sẽ giải trừ tất cả Hiệu Ứng Xấu và hồi HP bằng 10% Giới Hạn HP, với mỗi Hiệu Ứng Xấu bị giải trừ sẽ hồi thêm 2%.","icon":"assets/phu_to/26_Thanh_Tay_Than_Tam.png"},{"stt":27,"vi_tri":"H4C6","ten":"Hành Động Đồng Bộ","noi_dung":"Khi tiểu đội phe ta nhận được hiệu ứng Ưu Tiên Hành Động, ngẫu nhiên khiến một Tinh Anh/Thủ Lĩnh Phe Địch được Ưu Tiên Hành Động 20%.","icon":"assets/phu_to/27_Hanh_Dong_Dong_Bo.png"},{"stt":28,"vi_tri":"H4C7","ten":"Vết Thương Vĩnh Viễn","noi_dung":"Khi HP của tiểu đội phe ta giảm, Giới Hạn HP sẽ giảm một lượng bằng 20% HP bị giảm, tối đa giảm 60% Giới Hạn HP.","icon":"assets/phu_to/28_Vet_Thuong_Vinh_Vien.png"},{"stt":29,"vi_tri":"H5C1","ten":"Phản Ứng Tức Thời","noi_dung":"Khi Phần Trăm HP của kẻ địch giảm xuống dưới 50%, Ưu Tiên Hành Động 100%.","icon":"assets/phu_to/29_Phan_Ung_Tuc_Thoi.png"},{"stt":30,"vi_tri":"H5C2","ten":"Đánh Mất May Mắn","noi_dung":"Tỷ Lệ Đòn Đánh May Mắn của tiểu đội phe ta giảm 25%.","icon":"assets/phu_to/30_Danh_Mat_May_Man.png"},{"stt":31,"vi_tri":"H5C3","ten":"Oanh Tạc Nóng Bỏng","noi_dung":"Khi vào chiến đấu, xác suất bị tấn công của nhân vật đầu tiên Trên Sân của phe ta tăng đáng kể. Sau khi kẻ địch thi triển tấn công, khiến mục tiêu rơi vào trạng thái Thiêu Đốt, khi bắt đầu hiệp sẽ chịu Sát Thương Duy Trì bằng 12% Giới Hạn HP, duy trì 3 hiệp, trạng thái Thiêu Đốt này có thể cộng dồn.","icon":"assets/phu_to/31_Oanh_Tac_Nong_Bong.png"},{"stt":32,"vi_tri":"H5C4","ten":"Thích Khách Thời Gian","noi_dung":"Điểm Mốc Chiến Đấu sẽ xuất hiện Thích Khách Thời Gian, tấn công của nó sẽ giảm 7 điểm đếm ngược.","icon":"assets/phu_to/32_Thich_Khach_Thoi_Gian.png"},{"stt":33,"vi_tri":"H5C5","ten":"Khi Nhanh Khi Chậm","noi_dung":"Khi bắt đầu trận đấu, 2 nhân vật phe ta có Buff Tốc Độ cao nhất sẽ giảm 40% Buff Tốc Độ, 2 nhân vật phe ta có Buff Tốc Độ thấp nhất sẽ tăng 25% Buff Tốc Độ.","icon":"assets/phu_to/33_Khi_Nhanh_Khi_Cham.png"},{"stt":34,"vi_tri":"H5C6","ten":"Rơi Vào Bẫy","noi_dung":"Khi bắt đầu trận đấu, phe ta Trên Sân có 40% xác suất cơ bản rơi vào trạng thái Giam Cầm, Nhiễu Loạn, khiến hành động trì hoãn 20%, duy trì 1 hiệp.","icon":"assets/phu_to/34_Roi_Vao_Bay.png"},{"stt":35,"vi_tri":"H5C7","ten":"Cầm Máu Khẩn Cấp","noi_dung":"Mục tiêu phe địch khi vào chiến đấu sẽ chịu sát thương bằng 20% Giới Hạn HP, sau khi hành động sẽ hồi phục bằng 15% Giới Hạn HP, tối đa 3 lần.","icon":"assets/phu_to/35_Cam_Mau_Khan_Cap.png"},{"stt":36,"vi_tri":"H6C1","ten":"Phiền Muộn Trưởng Thành","noi_dung":"Sau khi đạt cấp 8, mỗi lần mua EXP sẽ mất 1 Xu Vàng.","icon":"assets/phu_to/36_Phien_Muon_Truong_Thanh.png"},{"stt":37,"vi_tri":"H6C2","ten":"Biến Báu Vật Thành Phế Liệu","noi_dung":"Khi bắt đầu mỗi vị diện, trang bị tiền cấp ghép lần đầu sẽ có 50% xác suất biến thành Túi Rác.","icon":"assets/phu_to/37_Bien_Bau_Vat_Thanh_Phe_Lieu.png"},{"stt":38,"vi_tri":"H6C3","ten":"Khởi Đầu Bất Lợi","noi_dung":"Khi bắt đầu trò chơi, HP tiểu đội giảm 20 điểm.","icon":"assets/phu_to/38_Khoi_Dau_Bat_Loi.png"},{"stt":39,"vi_tri":"H6C4","ten":"Phân Biệt Đối Xử","noi_dung":"Thành viên 1/2/3 sao trở lên của tiểu đội phe ta gây sát thương bằng 80%/90%/105% sát thương gốc.","icon":"assets/phu_to/39_Phan_Biet_Doi_Xu.png"},{"stt":40,"vi_tri":"H6C5","ten":"Kho Tàng Rỉ Sét","noi_dung":"Trong thanh vật phẩm Khu Vực Chuẩn Bị, cứ có 1 Trang Bị chưa được mặc, sát thương phe địch gây ra tăng 3%, sát thương phải chịu giảm 4%, tính tối đa 10 món.","icon":"assets/phu_to/40_Kho_Tang_Ri_Set.png"},{"stt":41,"vi_tri":"H6C6","ten":"Bảo Vệ Quá Nhiệt","noi_dung":"Sau khi nhân vật Trên Sân phe ta hành động liên tục, có 24% xác suất rơi vào trạng thái Đóng Băng.","icon":"assets/phu_to/41_Bao_Ve_Qua_Nhiet.png"},{"stt":42,"vi_tri":"H6C7","ten":"Phá Cũ Lập Mới","noi_dung":"Sau khi mục tiêu phe địch bị Phá Vỡ, Ưu Tiên Hành Động 20%, sát thương gây ra tăng 40%.","icon":"assets/phu_to/42_Pha_Cu_Lap_Moi.png"},{"stt":43,"vi_tri":"H7C1","ten":"Thời Gian Tiêu Hao Hồi Ức","noi_dung":"Khi phe ta Triệu Hồi Linh Hồn Ký Ức, giảm 5 điểm đếm ngược.","icon":"assets/phu_to/43_Thoi_Gian_Tieu_Hao_Hoi_Uc.png"},{"stt":44,"vi_tri":"H7C2","ten":"Nụ Cười Đáng Phạt","noi_dung":"Sau khi mục tiêu phe địch tấn công, giảm 10 Điểm Hài Hước.","icon":"assets/phu_to/44_Nu_Cuoi_Dang_Phat.png"},{"stt":45,"vi_tri":"H7C3","ten":"Lụi Tàn Liên Tục","noi_dung":"Mỗi khi toàn bộ phe địch hành động tổng cộng 7 lần, khiến toàn bộ phe ta bị lụi tàn, lần tấn công tiếp theo chỉ có thể gây 1 điểm sát thương, giải trừ sau khi thi triển 1 lần tấn công.","icon":"assets/phu_to/45_Lui_Tan_Lien_Tuc.png"},{"stt":46,"vi_tri":"H7C4","ten":"Quân Áp Sát Thành","noi_dung":"Khi bắt đầu hiệp của mục tiêu phe địch, khiến sát thương do toàn thể phe địch gây ra tăng 10%, tối đa 10 tầng.","icon":"assets/phu_to/46_Quan_Ap_Sat_Thanh.png"},{"stt":47,"vi_tri":"H7C5","ten":"Sát Thủ Sinh Mệnh Tiểu Đội","noi_dung":"Điểm Mốc Chiến Đấu sẽ xuất hiện Sát Thủ Sinh Mệnh Tiểu Đội, đòn tấn công của nó sẽ làm giảm 2 điểm HP tiểu đội.","icon":"assets/phu_to/47_Sat_Thu_Sinh_Menh_Tieu_Doi.png"},{"stt":48,"vi_tri":"H7C6","ten":"Cường Hóa Ác Ý","noi_dung":"Mỗi vị diện khiến thêm 1 điểm mốc trở thành điểm mốc Cường Hóa, HP/Tốc Độ/Sát thương gây ra của kẻ địch Cường Hóa tăng thêm 20%/20%/20%.","icon":"assets/phu_to/48_Cuong_Hoa_Ac_Y.png"},{"stt":49,"vi_tri":"H7C7","ten":"Chiếm Lĩnh Sân Khấu","noi_dung":"Người sở hữu \"Hào Quang Nhân Vật Chính\" gây 105% sát thương gốc, các nhân vật khác gây 80% sát thương gốc.","icon":"assets/phu_to/49_Chiem_Linh_San_Khau.png"},{"stt":50,"vi_tri":"H8C1","ten":"Khủng Hoảng Huy Động Vốn","noi_dung":"Giá cơ bản để làm mới Cửa Hàng chuyển thành 3 Xu Vàng, sau khi làm mới 30 lần hoặc đạt cấp 9 sẽ khôi phục về 2 Xu Vàng.","icon":"assets/phu_to/50_Khung_Hoang_Huy_Dong_Von.png"},{"stt":51,"vi_tri":"H8C2","ten":"Cung Không Đủ Cầu","noi_dung":"Trong Cửa Hàng có 10% xác suất xuất hiện \"Đá Bẩn\", \"Đá Bẩn\" sẽ chiếm một ô Cửa Hàng.","icon":"assets/phu_to/51_Cung_Khong_Du_Cau.png"},{"stt":52,"vi_tri":"H8C3","ten":"Quỷ Vương Hút Sao","noi_dung":"Cấm dùng tất cả Phụ Tố bên trái Phụ Tố này, cứ cấm dùng 1 Phụ Tố, khiến HP kẻ địch ở Điểm Mốc Thủ Lĩnh tăng 30%, Tốc Độ tăng 30%, sát thương gây ra tăng 30%.","icon":"assets/phu_to/52_Quy_Vuong_Hut_Sao.png"}];
-    const PHU_TO_TIERS_DEF = [
-      { key: 'SSS', label: 'SSS', sub: 'Siêu khó chịu' },
-      { key: 'S',   label: 'S',   sub: 'Khó chịu' },
-      { key: 'A',   label: 'A',   sub: 'tùy team' },
-      { key: 'B',   label: 'B',   sub: 'không cần quan tâm' },
-      { key: 'C',   label: 'C',   sub: 'nah skill issue' },
-      { key: 'pool', label: 'Kho', sub: 'Chưa xếp hạng' }
-    ];
-    // Bạn có thể dán kết quả "Copy JSON" vào đây để chốt bảng mặc định cho mọi người xem:
-    const PHU_TO_DEFAULT_TIERS = {"1":"B","2":"A","3":"B","4":"B","5":"B","6":"SSS","7":"S","8":"A","9":"SSS","10":"S","11":"C","12":"A","13":"B","14":"C","15":"C","16":"A","17":"B","18":"B","19":"A","20":"S","21":"SSS","22":"SSS","23":"SSS","24":"S","25":"A","26":"SSS","27":"S","28":"A","29":"A","30":"A","31":"S","32":"SSS","33":"S","34":"S","35":"S","36":"SSS","37":"SSS","38":"C","39":"C","40":"B","41":"S","42":"S","43":"S","44":"S","45":"SSS","46":"S","47":"SSS","48":"SSS","49":"C","50":"S","51":"S","52":"S"};
-    const PHU_TO_STORAGE_KEY = 'hsr_phu_to_tiers_v2';
-
-    let phuToTierMap = {};
-    let phuToEditMode = false;
-    let phuToDraggingStt = null;
-    let phuToActiveModalStt = null;
-
-    function loadPhuToTiers() {
-      const map = {};
-      PHU_TO_DATA.forEach(item => { map[item.stt] = PHU_TO_DEFAULT_TIERS[item.stt] || 'pool'; });
-      try {
-        const saved = localStorage.getItem(PHU_TO_STORAGE_KEY);
-        if (saved) {
-          const parsed = JSON.parse(saved);
-          Object.keys(parsed).forEach(k => {
-            const v = parsed[k];
-            if (['SSS', 'S', 'A', 'B', 'C', 'pool'].includes(v) && map.hasOwnProperty(k)) {
-              map[k] = v;
-            }
-          });
-        }
-      } catch (e) {}
-      phuToTierMap = map;
-    }
-
-    function savePhuToTiers() {
-      try {
-        localStorage.setItem(PHU_TO_STORAGE_KEY, JSON.stringify(phuToTierMap));
-      } catch (e) {}
-    }
-
-    function showPhuToToast(msg) {
-      const el = document.getElementById('ptToast');
-      if (!el) return;
-      el.textContent = msg;
-      el.classList.add('show');
-      clearTimeout(el._t);
-      el._t = setTimeout(() => el.classList.remove('show'), 2200);
-    }
-
-    function togglePhuToEditMode() {
-      phuToEditMode = !phuToEditMode;
-      const sec = document.getElementById('section-phu-to');
-      const btn = document.getElementById('ptEditToggleBtn');
-      if (sec) sec.classList.toggle('edit-mode', phuToEditMode);
-      if (btn) {
-        btn.classList.toggle('active', phuToEditMode);
-        btn.textContent = phuToEditMode ? '✅ Xong (Đang xếp)' : '✏️ Chế độ Xếp Tier';
-      }
-      renderPhuToBoard();
-    }
-
-    function setPhuToTier(stt, tier) {
-      if (!['SSS', 'S', 'A', 'B', 'C', 'pool'].includes(tier)) return;
-      phuToTierMap[stt] = tier;
-      savePhuToTiers();
-      renderPhuToBoard();
-    }
-
-    function renderPhuToBoard() {
-      const container = document.getElementById('ptTiersContainer');
-      if (!container) return;
-      const q = (document.getElementById('ptSearchInput')?.value || '').trim().toLowerCase();
-
-      const filtered = PHU_TO_DATA.filter(item => {
-        if (!q) return true;
-        return item.ten.toLowerCase().includes(q)
-          || item.noi_dung.toLowerCase().includes(q)
-          || item.vi_tri.toLowerCase().includes(q)
-          || String(item.stt) === q;
-      });
-
-      const badge = document.getElementById('ptCountBadge');
-      if (badge) badge.textContent = q ? `${filtered.length} / 52 Phụ Tố` : '52 Phụ Tố';
-
-      container.innerHTML = '';
-
-      PHU_TO_TIERS_DEF.forEach(tDef => {
-        const items = filtered.filter(it => (phuToTierMap[it.stt] || 'pool') === tDef.key);
-        // Hide empty pool tray when NOT in edit mode
-        if (tDef.key === 'pool' && items.length === 0 && !phuToEditMode) return;
-
-        const row = document.createElement('div');
-        row.className = 'pt-tier-row';
-        row.dataset.tier = tDef.key;
-
-        row.addEventListener('dragover', e => {
-          if (!phuToEditMode) return;
-          e.preventDefault();
-          row.classList.add('drag-over');
-        });
-        row.addEventListener('dragleave', () => row.classList.remove('drag-over'));
-        row.addEventListener('drop', e => {
-          e.preventDefault();
-          row.classList.remove('drag-over');
-          if (!phuToEditMode || !phuToDraggingStt) return;
-          setPhuToTier(phuToDraggingStt, tDef.key);
-          phuToDraggingStt = null;
-        });
-
-        const badgeCol = document.createElement('div');
-        badgeCol.className = 'pt-tier-badge tier-' + tDef.key;
-        badgeCol.innerHTML = `<div class="pt-tier-name">${tDef.label}</div><div class="pt-tier-sub">${tDef.sub}</div><div class="pt-tier-count">${items.length}</div>`;
-
-        const cardsCol = document.createElement('div');
-        cardsCol.className = 'pt-tier-cards';
-
-        if (items.length === 0) {
-          const empty = document.createElement('div');
-          empty.className = 'pt-empty-drop';
-          empty.textContent = phuToEditMode
-            ? `Kéo thẻ phụ tố vào đây để xếp vào mức ${tDef.label}`
-            : `Chưa có phụ tố ở mức ${tDef.label}`;
-          cardsCol.appendChild(empty);
-        } else {
-          items.forEach(item => {
-            const card = document.createElement('div');
-            card.className = 'pt-card';
-            card.setAttribute('role', 'button');
-            card.setAttribute('tabindex', '0');
-            card.setAttribute('title', `#${item.stt} (${item.vi_tri}) ${item.ten} — ${item.noi_dung}`);
-            card.draggable = phuToEditMode;
-
-            card.addEventListener('dragstart', e => {
-              if (!phuToEditMode) { e.preventDefault(); return; }
-              phuToDraggingStt = item.stt;
-              card.classList.add('dragging');
-              if (e.dataTransfer) e.dataTransfer.setData('text/plain', String(item.stt));
-            });
-            card.addEventListener('dragend', () => card.classList.remove('dragging'));
-            card.addEventListener('click', e => {
-              if (e.target.closest('.pt-qt-btn')) return;
-              openPhuToModal(item.stt);
-            });
-            card.addEventListener('keydown', e => {
-              if ((e.key === 'Enter' || e.key === ' ') && e.target === card) {
-                e.preventDefault();
-                openPhuToModal(item.stt);
-              }
-            });
-
-            const curTier = phuToTierMap[item.stt] || 'pool';
-            card.innerHTML = `
-              <div class="pt-card-img-wrap">
-                <img src="${item.icon}" alt="${item.ten}" loading="lazy" decoding="async">
-                <span class="pt-card-num">#${String(item.stt).padStart(2, '0')}</span>
-              </div>
-              <div class="pt-card-name">${item.ten}</div>
-              <div class="pt-quick-tiers">
-                ${['SSS','S','A','B','C'].map(tk => `<button type="button" class="pt-qt-btn qt-${tk}${curTier === tk ? ' current' : ''}" onclick="setPhuToTier(${item.stt},'${tk}')" aria-label="Xếp ${item.ten} vào ${tk}">${tk === 'SSS' ? 'SSS' : tk}</button>`).join('')}
-              </div>
-            `;
-            cardsCol.appendChild(card);
-          });
-        }
-
-        row.appendChild(badgeCol);
-        row.appendChild(cardsCol);
-        container.appendChild(row);
-      });
-    }
-
-    function openPhuToModal(stt) {
-      const item = PHU_TO_DATA.find(x => x.stt === stt);
-      if (!item) return;
-      phuToActiveModalStt = stt;
-      const curTier = phuToTierMap[stt] || 'pool';
-      document.getElementById('ptModalImg').src = item.icon;
-      document.getElementById('ptModalImg').alt = item.ten;
-      document.getElementById('ptModalName').textContent = item.ten;
-      document.getElementById('ptModalMeta').textContent = `#${String(item.stt).padStart(2, '0')} · Vị trí ${item.vi_tri}`;
-      document.getElementById('ptModalTierBadge').textContent = curTier === 'pool' ? 'Chưa xếp' : `Tier ${curTier}`;
-      document.getElementById('ptModalDesc').textContent = item.noi_dung;
-      document.querySelectorAll('.pt-pick-btn').forEach(btn => {
-        const isMatch = btn.classList.contains('pt-pick-' + curTier);
-        btn.classList.toggle('active', isMatch);
-      });
-      document.getElementById('phuToModalBackdrop').classList.add('open');
-    }
-
-    function closePhuToModal() {
-      const bd = document.getElementById('phuToModalBackdrop');
-      if (bd) bd.classList.remove('open');
-    }
-
-    function setPhuToTierFromModal(tier) {
-      if (phuToActiveModalStt == null) return;
-      setPhuToTier(phuToActiveModalStt, tier);
-      openPhuToModal(phuToActiveModalStt);
-      showPhuToToast(`Đã xếp #${phuToActiveModalStt} vào ${tier === 'pool' ? 'Kho' : 'Tier ' + tier}`);
-    }
-
-    function buildExportObject() {
-      const byTier = { SSS: [], S: [], A: [], B: [], C: [], pool: [] };
-      PHU_TO_DATA.forEach(item => {
-        const t = phuToTierMap[item.stt] || 'pool';
-        byTier[t].push(item.stt);
-      });
-      return { map: phuToTierMap, byTier };
-    }
-
-    function copyPhuToJSON() {
-      const text = JSON.stringify(phuToTierMap);
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text)
-          .then(() => showPhuToToast('Đã copy JSON xếp hạng!'))
-          .catch(() => prompt('Copy đoạn JSON này:', text));
-      } else {
-        prompt('Copy đoạn JSON này:', text);
-      }
-    }
-
-    function importPhuToJSON() {
-      const raw = prompt('Dán đoạn JSON xếp hạng Phụ Tố vào đây:');
-      if (!raw) return;
-      try {
-        const parsed = JSON.parse(raw);
-        const srcMap = parsed.map ? parsed.map : parsed;
-        let updated = 0;
-        PHU_TO_DATA.forEach(item => {
-          const v = srcMap[item.stt];
-          if (['SSS', 'S', 'A', 'B', 'C', 'pool'].includes(v)) {
-            phuToTierMap[item.stt] = v;
-            updated++;
-          }
-        });
-        savePhuToTiers();
-        renderPhuToBoard();
-        showPhuToToast(`Đã nhập ${updated} phụ tố!`);
-      } catch (e) {
-        alert('JSON không hợp lệ. Vui lòng kiểm tra lại.');
-      }
-    }
-
-    function moveAllPhuToToPool() {
-      if (!confirm('Đưa toàn bộ 52 Phụ Tố về Kho chưa xếp hạng?')) return;
-      PHU_TO_DATA.forEach(item => { phuToTierMap[item.stt] = 'pool'; });
-      savePhuToTiers();
-      renderPhuToBoard();
-      showPhuToToast('Đã đưa 52 phụ tố về Kho');
-    }
-
-    function resetPhuToTiers() {
-      if (!confirm('Đặt lại bảng xếp hạng Phụ Tố về mặc định?')) return;
-      try { localStorage.removeItem(PHU_TO_STORAGE_KEY); } catch (e) {}
-      loadPhuToTiers();
-      renderPhuToBoard();
-      showPhuToToast('Đã đặt lại mặc định');
-    }
-
-    // Close modal on Escape
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') closePhuToModal();
-    });
-
-    loadPhuToTiers();
-    renderPhuToBoard();
-  </script>
-
-
-  <!-- Universal Bottom Icon-Only Tier Ranker -->
-  <div class="global-tier-rank-wrap" id="globalTierRankBar">
-    <button type="button" id="gtrToggleBtn" class="gtr-icon-btn" onclick="toggleGlobalTierEdit()" title="Chế độ Xếp Tier" aria-label="Bật hoặc tắt chế độ xếp tier">✏️</button>
-    <div class="gtr-extra-tools">
-      <button type="button" class="gtr-icon-btn" onclick="gtrCopyJSON()" title="Copy JSON xếp hạng" aria-label="Copy JSON xếp hạng">📋</button>
-      <button type="button" class="gtr-icon-btn" onclick="gtrImportJSON()" title="Nhập JSON xếp hạng" aria-label="Nhập JSON xếp hạng">📥</button>
-      <button type="button" class="gtr-icon-btn" onclick="gtrResetActive()" title="Đặt lại danh sách hiện tại" aria-label="Đặt lại danh sách hiện tại">🔄</button>
-    </div>
-  </div>
-  <div id="gtrToast" class="gtr-toast" role="status" aria-live="polite"></div>
-  <div id="gtrPickerBackdrop" class="gtr-picker-backdrop" onclick="if(event.target===this)gtrClosePicker()">
-    <div class="gtr-picker-sheet" role="dialog" aria-modal="true" aria-label="Chọn tier">
-      <div class="gtr-picker-title">
-        <span id="gtrPickerName">Chọn mức Tier</span>
-        <button type="button" class="btn-close-modal" onclick="gtrClosePicker()" aria-label="Đóng">✕</button>
-      </div>
-      <div id="gtrPickerGrid" class="gtr-picker-grid"></div>
-    </div>
-  </div>
-
-  <script id="universal-tier-ranker">
-    // ===== UNIVERSAL TIER RANKER (all 6 tier lists) =====
-    (function () {
-      const STORAGE_PREFIX = 'hsr_universal_tiers_v1:';
-      const CARD_SEL = '.char-card, .equip-card, .env-detail-card, .aura-detail-card, .basic-detail-card';
-      let editOn = false;
-      let dragCard = null;
-      let dragScope = null;
-      let pickerTarget = null;
-      let pickerScope = null;
-
-      function showToast(msg) {
-        const el = document.getElementById('gtrToast');
-        if (!el) return;
-        el.textContent = msg;
-        el.classList.add('show');
-        clearTimeout(el._t);
-        el._t = setTimeout(() => el.classList.remove('show'), 2200);
-      }
-
-      function getActiveScopeEl() {
-        const activeSec = document.querySelector('.page-section.active');
-        if (!activeSec) return null;
-        if (activeSec.id === 'section-chien-luoc') {
-          return activeSec.querySelector('.cl-subtab-section.active') || activeSec;
-        }
-        return activeSec;
-      }
-
-      function getScopeKey(scopeEl) {
-        if (!scopeEl) return '';
-        return scopeEl.id || 'unknown';
-      }
-
-      function getCardKey(card) {
-        if (card.dataset.name) return card.dataset.name.trim();
-        const label = card.querySelector('.char-name-label, .equip-name-label, .env-name, .aura-name, .detail-card-name');
-        if (label) return label.textContent.trim();
-        return card.textContent.trim().slice(0, 60);
-      }
-
-      function getRowLabel(row, idx) {
-        const main = row.querySelector('.tier-title-main');
-        const txt = main ? main.textContent.replace(/\s+/g, ' ').trim() : '';
-        return txt || ('Tier ' + (idx + 1));
-      }
-
-      function getRows(scopeEl) {
-        if (!scopeEl) return [];
-        return Array.from(scopeEl.querySelectorAll('.tier-row'));
-      }
-
-      function saveScope(scopeEl) {
-        if (!scopeEl || scopeEl.id === 'section-phu-to') return;
-        const rows = getRows(scopeEl);
-        const map = {};
-        rows.forEach((row, rIdx) => {
-          row.querySelectorAll(CARD_SEL).forEach(card => {
-            const key = getCardKey(card);
-            if (key) map[key] = rIdx;
-          });
-        });
-        try {
-          localStorage.setItem(STORAGE_PREFIX + getScopeKey(scopeEl), JSON.stringify(map));
-        } catch (e) {}
-      }
-
-      function restoreScope(scopeEl) {
-        if (!scopeEl || scopeEl.id === 'section-phu-to') return;
-        let saved = null;
-        try {
-          const raw = localStorage.getItem(STORAGE_PREFIX + getScopeKey(scopeEl));
-          if (raw) saved = JSON.parse(raw);
-        } catch (e) {}
-        if (!saved) return;
-        const rows = getRows(scopeEl);
-        const cols = rows.map(r => r.querySelector('.tier-cards-col'));
-        scopeEl.querySelectorAll(CARD_SEL).forEach(card => {
-          const key = getCardKey(card);
-          if (key && Object.prototype.hasOwnProperty.call(saved, key)) {
-            const idx = Number(saved[key]);
-            if (Number.isInteger(idx) && cols[idx]) {
-              cols[idx].appendChild(card);
-            }
-          }
-        });
-      }
-
-      function bindScope(scopeEl) {
-        if (!scopeEl || scopeEl.id === 'section-phu-to' || scopeEl.dataset.gtrBound) return;
-        scopeEl.dataset.gtrBound = '1';
-        const rows = getRows(scopeEl);
-
-        rows.forEach(row => {
-          row.addEventListener('dragover', e => {
-            if (!editOn || dragScope !== scopeEl) return;
-            e.preventDefault();
-            row.classList.add('gtr-drag-over');
-          });
-          row.addEventListener('dragleave', e => {
-            if (!row.contains(e.relatedTarget)) row.classList.remove('gtr-drag-over');
-          });
-          row.addEventListener('drop', e => {
-            e.preventDefault();
-            row.classList.remove('gtr-drag-over');
-            if (!editOn || !dragCard || dragScope !== scopeEl) return;
-            const col = row.querySelector('.tier-cards-col');
-            if (col) {
-              col.appendChild(dragCard);
-              saveScope(scopeEl);
-              showToast('Đã chuyển vào ' + getRowLabel(row, rows.indexOf(row)));
-            }
-            dragCard.classList.remove('gtr-dragging');
-            dragCard = null;
-            dragScope = null;
-          });
-        });
-
-        // Capture click while edit mode is ON -> open quick tier picker instead of normal detail modal
-        scopeEl.addEventListener('click', e => {
-          if (!editOn) return;
-          const card = e.target.closest(CARD_SEL);
-          if (!card || !scopeEl.contains(card)) return;
-          e.preventDefault();
-          e.stopPropagation();
-          openPicker(scopeEl, card);
-        }, true);
-
-        scopeEl.addEventListener('dragstart', e => {
-          if (!editOn) return;
-          const card = e.target.closest(CARD_SEL);
-          if (!card || !scopeEl.contains(card)) return;
-          dragCard = card;
-          dragScope = scopeEl;
-          card.classList.add('gtr-dragging');
-          if (e.dataTransfer) e.dataTransfer.setData('text/plain', getCardKey(card));
-        });
-
-        scopeEl.addEventListener('dragend', () => {
-          if (dragCard) dragCard.classList.remove('gtr-dragging');
-          document.querySelectorAll('.gtr-drag-over').forEach(el => el.classList.remove('gtr-drag-over'));
-          dragCard = null;
-          dragScope = null;
-        });
-      }
-
-      function syncDraggables() {
-        document.querySelectorAll(CARD_SEL).forEach(card => {
-          card.draggable = editOn;
-        });
-      }
-
-      function openPicker(scopeEl, card) {
-        pickerScope = scopeEl;
-        pickerTarget = card;
-        const rows = getRows(scopeEl);
-        const curRow = card.closest('.tier-row');
-        const grid = document.getElementById('gtrPickerGrid');
-        document.getElementById('gtrPickerName').textContent = 'Chuyển: ' + getCardKey(card);
-        grid.innerHTML = '';
-        rows.forEach((row, idx) => {
-          const btn = document.createElement('button');
-          btn.type = 'button';
-          btn.className = 'gtr-picker-btn' + (row === curRow ? ' current' : '');
-          btn.textContent = getRowLabel(row, idx);
-          btn.onclick = () => {
-            const col = row.querySelector('.tier-cards-col');
-            if (col) {
-              col.appendChild(card);
-              saveScope(scopeEl);
-              showToast('Đã chuyển vào ' + getRowLabel(row, idx));
-            }
-            window.gtrClosePicker();
-          };
-          grid.appendChild(btn);
-        });
-        document.getElementById('gtrPickerBackdrop').classList.add('open');
-      }
-
-      window.gtrClosePicker = function () {
-        document.getElementById('gtrPickerBackdrop').classList.remove('open');
-        pickerTarget = null;
-        pickerScope = null;
-      };
-
-      window.toggleGlobalTierEdit = function () {
-        editOn = !editOn;
-        document.body.classList.toggle('global-tier-edit', editOn);
-        const btn = document.getElementById('gtrToggleBtn');
-        if (btn) {
-          btn.classList.toggle('active', editOn);
-          btn.textContent = editOn ? '✅' : '✏️';
-          btn.title = editOn ? 'Hoàn tất xếp Tier' : 'Chế độ Xếp Tier';
-        }
-        // Sync Phụ Tố ranker too
-        if (typeof phuToEditMode !== 'undefined' && phuToEditMode !== editOn && typeof togglePhuToEditMode === 'function') {
-          togglePhuToEditMode();
-        }
-        syncDraggables();
-        showToast(editOn ? 'Đã bật chế độ xếp Tier (kéo thả hoặc bấm thẻ)' : 'Đã lưu & tắt chế độ xếp Tier');
-      };
-
-      window.gtrCopyJSON = function () {
-        const scopeEl = getActiveScopeEl();
-        if (!scopeEl) return;
-        if (scopeEl.id === 'section-phu-to' && typeof copyPhuToJSON === 'function') {
-          copyPhuToJSON();
-          return;
-        }
-        const rows = getRows(scopeEl);
-        const map = {};
-        rows.forEach((row, rIdx) => {
-          row.querySelectorAll(CARD_SEL).forEach(card => {
-            const k = getCardKey(card);
-            if (k) map[k] = getRowLabel(row, rIdx);
-          });
-        });
-        const payload = JSON.stringify({ scope: getScopeKey(scopeEl), tiers: map });
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(payload)
-            .then(() => showToast('Đã copy JSON xếp hạng!'))
-            .catch(() => prompt('Copy JSON:', payload));
-        } else {
-          prompt('Copy JSON:', payload);
-        }
-      };
-
-      window.gtrImportJSON = function () {
-        const scopeEl = getActiveScopeEl();
-        if (!scopeEl) return;
-        if (scopeEl.id === 'section-phu-to' && typeof importPhuToJSON === 'function') {
-          importPhuToJSON();
-          return;
-        }
-        const raw = prompt('Dán đoạn JSON xếp hạng vào đây:');
-        if (!raw) return;
-        try {
-          const parsed = JSON.parse(raw);
-          const tiers = parsed.tiers || parsed;
-          const rows = getRows(scopeEl);
-          const labelToCol = {};
-          rows.forEach((row, idx) => {
-            labelToCol[getRowLabel(row, idx)] = row.querySelector('.tier-cards-col');
-          });
-          let count = 0;
-          scopeEl.querySelectorAll(CARD_SEL).forEach(card => {
-            const k = getCardKey(card);
-            if (k && tiers[k] !== undefined) {
-              const targetCol = labelToCol[tiers[k]] || (rows[Number(tiers[k])] && rows[Number(tiers[k])].querySelector('.tier-cards-col'));
-              if (targetCol) {
-                targetCol.appendChild(card);
-                count++;
-              }
-            }
-          });
-          saveScope(scopeEl);
-          showToast('Đã nhập ' + count + ' mục!');
-        } catch (e) {
-          alert('JSON không hợp lệ.');
-        }
-      };
-
-      window.gtrResetActive = function () {
-        const scopeEl = getActiveScopeEl();
-        if (!scopeEl) return;
-        if (scopeEl.id === 'section-phu-to' && typeof resetPhuToTiers === 'function') {
-          resetPhuToTiers();
-          return;
-        }
-        if (!confirm('Đặt lại thứ tự mặc định cho danh sách này? (Trang sẽ tải lại)')) return;
-        try { localStorage.removeItem(STORAGE_PREFIX + getScopeKey(scopeEl)); } catch (e) {}
-        location.reload();
-      };
-
-      // Init all scopes on load
-      const allScopes = [
-        'section-nhan-vat',
-        'section-trang-bi',
-        'section-moi-truong',
-        'section-hao-quang',
-        'cl-sub-bac',
-        'cl-sub-vang',
-        'cl-sub-mau'
-      ].map(id => document.getElementById(id)).filter(Boolean);
-
-      allScopes.forEach(sc => {
-        restoreScope(sc);
-        bindScope(sc);
-      });
-
-      document.addEventListener('keydown', e => {
-        if (e.key === 'Escape') window.gtrClosePicker();
       });
     })();
   </script>
